@@ -237,6 +237,79 @@ img { max-width: 100%; display: block; }
   .mark-coffee-sm, .mark-scuff { display: none; }
 }
 
+/* ═══ EPHEMERA — objects left on the map (cast shadows, not stains) ═══ */
+.object {
+  position: absolute; z-index: 2;
+  pointer-events: none;
+}
+.patch-round {
+  top: 108px; right: 5%; width: 128px;
+  transform: rotate(9deg);
+  filter: drop-shadow(0 6px 10px rgba(34, 64, 58, 0.35));
+}
+.patch-rocker {
+  bottom: 44px; right: 6%; width: 168px;
+  transform: rotate(-7deg);
+  filter: drop-shadow(0 5px 8px rgba(34, 64, 58, 0.3));
+}
+.bolt-set {
+  bottom: 40px; right: 7%; width: 120px;
+}
+.order-sheet {
+  bottom: 90px; left: 3%; width: 216px;
+  transform: rotate(-4.5deg);
+  background: #FCFBF5;
+  border: 1px solid color-mix(in srgb, var(--ink) 35%, transparent);
+  box-shadow: 0 10px 22px -8px color-mix(in srgb, var(--ink) 50%, transparent);
+  padding: 14px 16px 16px;
+}
+.order-title {
+  font-family: var(--hand); font-weight: 700;
+  font-size: 1.15rem; letter-spacing: 0.1em; text-transform: uppercase;
+  line-height: 1.1;
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 5px; margin-bottom: 3px;
+}
+.order-sub {
+  font-family: var(--serif); font-style: italic;
+  font-size: 0.68rem; color: var(--ink-soft);
+  margin-bottom: 8px;
+}
+.order-rows { list-style: none; }
+.order-rows li {
+  display: flex; align-items: baseline; gap: 8px;
+  border-bottom: 1px dotted color-mix(in srgb, var(--ink) 35%, transparent);
+  padding: 3px 0 2px;
+}
+.order-label {
+  flex: 0 0 62px;
+  font-family: var(--serif);
+  font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.order-hand {
+  font-family: var(--hand); font-weight: 700;
+  font-size: 1rem; line-height: 1.1;
+  color: var(--ink);
+}
+.order-stamp {
+  position: absolute; right: 10px; bottom: 34px;
+  font-family: var(--hand); font-weight: 700;
+  font-size: 1.05rem; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--red); border: 2px solid var(--red);
+  padding: 1px 8px;
+  transform: rotate(-11deg);
+  opacity: 0.85;
+}
+@media (max-width: 1200px) {
+  .order-sheet { left: 1%; width: 190px; }
+}
+@media (max-width: 900px) {
+  .patch-round { width: 92px; top: 30px; right: 4%; }
+  .patch-rocker, .order-sheet { display: none; }
+  .bolt-set { width: 84px; bottom: 16px; right: 4%; }
+}
+
 /* ═══ HERO — the chart ═══ */
 .hero {
   position: relative;
