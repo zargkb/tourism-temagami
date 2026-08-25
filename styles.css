@@ -301,6 +301,16 @@ img { max-width: 100%; display: block; }
   transform: rotate(-11deg);
   opacity: 0.85;
 }
+.matchbook {
+  bottom: 64px; right: 7%; width: 94px;
+  transform: rotate(7deg);
+  filter: drop-shadow(0 6px 9px rgba(34, 64, 58, 0.32));
+}
+.lure {
+  bottom: 64px; right: 5%; width: 158px;
+  transform: rotate(-9deg);
+  filter: drop-shadow(0 4px 6px rgba(34, 64, 58, 0.28));
+}
 @media (max-width: 1200px) {
   .order-sheet { left: 1%; width: 190px; }
 }
@@ -308,6 +318,8 @@ img { max-width: 100%; display: block; }
   .patch-round { width: 92px; top: 30px; right: 4%; }
   .patch-rocker, .order-sheet { display: none; }
   .bolt-set { width: 84px; bottom: 16px; right: 4%; }
+  .matchbook { width: 66px; bottom: 24px; right: 5%; }
+  .lure { width: 112px; bottom: 20px; right: 4%; }
 }
 
 /* ═══ HERO — the chart ═══ */
