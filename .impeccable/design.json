@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-25T00:00:00Z",
+  "title": "Design System: Tourism Temagami",
+  "extensions": {
+    "colorMeta": {
+      "red": {
+        "role": "primary",
+        "displayName": "Canoe-Hull Red",
+        "canonical": "#B3402A",
+        "tonalRamp": ["oklch(20% 0.09 32)", "oklch(30% 0.11 32)", "oklch(40% 0.13 32)", "oklch(50% 0.14 32)", "oklch(60% 0.13 32)", "oklch(72% 0.10 32)", "oklch(84% 0.06 32)", "oklch(94% 0.03 32)"]
+      },
+      "red-deep": {
+        "role": "primary",
+        "displayName": "Hull Red Deep",
+        "canonical": "#8F3220",
+        "tonalRamp": ["oklch(18% 0.08 32)", "oklch(27% 0.10 32)", "oklch(36% 0.12 32)", "oklch(45% 0.13 32)", "oklch(57% 0.12 32)", "oklch(70% 0.09 32)", "oklch(83% 0.06 32)", "oklch(94% 0.02 32)"]
+      },
+      "red-light": {
+        "role": "primary",
+        "displayName": "Hull Red Light",
+        "canonical": "#E29A86",
+        "tonalRamp": ["oklch(24% 0.06 32)", "oklch(35% 0.08 32)", "oklch(46% 0.09 32)", "oklch(58% 0.10 32)", "oklch(70% 0.09 32)", "oklch(78% 0.08 32)", "oklch(87% 0.05 32)", "oklch(95% 0.02 32)"]
+      },
+      "lamp": {
+        "role": "secondary",
+        "displayName": "Lantern Gold",
+        "canonical": "#E8B04B",
+        "tonalRamp": ["oklch(25% 0.06 82)", "oklch(36% 0.08 82)", "oklch(48% 0.10 82)", "oklch(60% 0.12 82)", "oklch(72% 0.13 82)", "oklch(80% 0.13 82)", "oklch(88% 0.09 82)", "oklch(95% 0.04 82)"]
+      },
+      "spruce": {
+        "role": "neutral",
+        "displayName": "Spruce Buckram",
+        "canonical": "#1E2B20",
+        "tonalRamp": ["oklch(16% 0.02 152)", "oklch(26% 0.025 152)", "oklch(37% 0.03 152)", "oklch(48% 0.03 152)", "oklch(60% 0.03 152)", "oklch(72% 0.025 152)", "oklch(84% 0.02 152)", "oklch(95% 0.01 152)"]
+      },
+      "spruce-deep": {
+        "role": "neutral",
+        "displayName": "Spruce Deep",
+        "canonical": "#131C15",
+        "tonalRamp": ["oklch(13% 0.02 152)", "oklch(23% 0.025 152)", "oklch(34% 0.03 152)", "oklch(45% 0.03 152)", "oklch(57% 0.03 152)", "oklch(70% 0.025 152)", "oklch(83% 0.02 152)", "oklch(94% 0.01 152)"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Chart Paper",
+        "canonical": "#EDF2EE",
+        "tonalRamp": ["oklch(18% 0.01 152)", "oklch(30% 0.01 152)", "oklch(42% 0.01 152)", "oklch(54% 0.01 152)", "oklch(66% 0.01 152)", "oklch(78% 0.01 152)", "oklch(88% 0.008 152)", "oklch(96% 0.006 152)"]
+      },
+      "paper-mat": {
+        "role": "neutral",
+        "displayName": "Paper Mat",
+        "canonical": "#F7FAF6",
+        "tonalRamp": ["oklch(20% 0.008 152)", "oklch(32% 0.008 152)", "oklch(44% 0.008 152)", "oklch(56% 0.008 152)", "oklch(68% 0.008 152)", "oklch(80% 0.008 152)", "oklch(90% 0.006 152)", "oklch(98% 0.004 152)"]
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Paper Deep",
+        "canonical": "#DFE8E1",
+        "tonalRamp": ["oklch(17% 0.01 152)", "oklch(29% 0.012 152)", "oklch(41% 0.012 152)", "oklch(53% 0.012 152)", "oklch(65% 0.012 152)", "oklch(77% 0.012 152)", "oklch(87% 0.01 152)", "oklch(93% 0.008 152)"]
+      },
+      "paper-soft": {
+        "role": "neutral",
+        "displayName": "Paper Soft",
+        "canonical": "#AFC2B2",
+        "tonalRamp": ["oklch(16% 0.015 152)", "oklch(27% 0.02 152)", "oklch(38% 0.022 152)", "oklch(50% 0.024 152)", "oklch(62% 0.024 152)", "oklch(74% 0.022 152)", "oklch(80% 0.02 152)", "oklch(94% 0.01 152)"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Typewriter Ink",
+        "canonical": "#17211A",
+        "tonalRamp": ["oklch(14% 0.015 152)", "oklch(24% 0.02 152)", "oklch(35% 0.022 152)", "oklch(47% 0.024 152)", "oklch(59% 0.024 152)", "oklch(71% 0.02 152)", "oklch(84% 0.015 152)", "oklch(95% 0.008 152)"]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#47584C",
+        "tonalRamp": ["oklch(15% 0.02 158)", "oklch(25% 0.025 158)", "oklch(36% 0.028 158)", "oklch(43% 0.03 158)", "oklch(56% 0.03 158)", "oklch(69% 0.025 158)", "oklch(82% 0.02 158)", "oklch(94% 0.01 158)"]
+      },
+      "buckram-plate": {
+        "role": "neutral",
+        "displayName": "Buckram Plate",
+        "canonical": "#1A2620",
+        "tonalRamp": ["oklch(15% 0.02 160)", "oklch(25% 0.025 160)", "oklch(36% 0.028 160)", "oklch(48% 0.03 160)", "oklch(60% 0.03 160)", "oklch(72% 0.025 160)", "oklch(84% 0.02 160)", "oklch(95% 0.01 160)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero title only — TEMAGAMI stamped across the cover. Uppercase, 800." },
+      "headline": { "displayName": "Headline", "purpose": "Entry titles (h2). Uppercase, text-wrap: balance; night page runs clamp(2.8rem, 6vw, 5.4rem)." },
+      "title": { "displayName": "Title", "purpose": "Plate and register headings (h3). Uppercase; lead plates clamp(1.9rem, 3vw, 2.7rem), registers clamp(1.7rem, 2.6vw, 2.4rem)." },
+      "body": { "displayName": "Body", "purpose": "All running text in the typewriter log voice. 62ch max in entry bodies; italic reserved for ledger notes." },
+      "label": { "displayName": "Label", "purpose": "The ruled-row grammar: uppercase, 0.12em tracking, tabular numerals. Captions 0.72rem, nav 0.74rem/700/0.16em, buttons 0.82rem/700/0.16em, stamps 0.6-0.62rem/700/0.1em." }
+    },
+    "shadows": [
+      { "name": "plate-lift", "value": "0 10px 26px -8px color-mix(in srgb, #131C15 30%, transparent)", "purpose": "Under light plates — the only shadow on paper pages; plates are physical objects, everything else prints flat." },
+      { "name": "plate-lift-dark", "value": "0 12px 30px -8px rgba(0, 0, 0, 0.5)", "purpose": "Under dark plates on buckram spreads." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The single easing for every authored motion." },
+      { "name": "ink-in", "value": "opacity/transform 0.6s ease-out, from opacity 0 / translateY(16px)", "purpose": "Below-fold blocks settle onto the page once, at 12% viewport intersection. Never re-runs." },
+      { "name": "stamp-settle", "value": "opacity/transform 0.28s ease-out, from rotate(-14deg) scale(1.35) to rotate(-6deg) scale(1)", "purpose": "Portage stamps press in as the reader scrolls past each section boundary." },
+      { "name": "route-draw", "value": "stroke-dashoffset bound to scroll progress, rAF-throttled", "purpose": "The red gutter route line draws with the reader down the full page; rebuilt on resize and widget load." },
+      { "name": "ink-flip", "value": "background-color/color/border-color 0.12s linear", "purpose": "Binary hover flips on buttons, nav links, ledger actions — a stamp, not a fade." },
+      { "name": "index-slide", "value": "transform 0.3s ease-out", "purpose": "Mobile index overlay slides in from the right; body scroll locks while open." },
+      { "name": "reduced-motion", "value": "all transitions/animations forced to 0.01ms; .pre visible; stamps at rest; route fully drawn; scroll-behavior auto", "purpose": "prefers-reduced-motion: reduce shows the finished log with no drawing." }
+    ],
+    "breakpoints": [
+      { "name": "plate-loosen", "value": "1080px" },
+      { "name": "gutter-narrow", "value": "900px" },
+      { "name": "rows-wrap", "value": "560px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Stamp Button (Outline)",
+      "kind": "button",
+      "refersTo": "button-stamp",
+      "description": "Default rubber-stamp CTA: red outline that floods solid red on hover.",
+      "html": "<a class=\"ds-stamp-btn\" href=\"#\">Contact Us</a>",
+      "css": ".ds-stamp-btn { display: inline-block; font-family: 'Courier Prime', 'Courier New', monospace; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 15px 30px; border: 2px solid var(--red, #B3402A); color: var(--red, #B3402A); background: transparent; text-decoration: none; cursor: pointer; transition: background-color 0.12s linear, color 0.12s linear; } .ds-stamp-btn:hover, .ds-stamp-btn:focus-visible { background: var(--red, #B3402A); color: var(--paper, #EDF2EE); } .ds-stamp-btn:focus-visible { outline: 2px solid var(--red, #B3402A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Stamp Button (Solid)",
+      "kind": "button",
+      "refersTo": "button-stamp-solid",
+      "description": "The one primary action per page; darkens to hull-red-deep on hover.",
+      "html": "<a class=\"ds-stamp-btn-solid\" href=\"#\">Plan Your Trip</a>",
+      "css": ".ds-stamp-btn-solid { display: inline-block; font-family: 'Courier Prime', 'Courier New', monospace; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 15px 30px; border: 2px solid var(--red, #B3402A); color: var(--paper, #EDF2EE); background: var(--red, #B3402A); text-decoration: none; cursor: pointer; transition: background-color 0.12s linear, border-color 0.12s linear; } .ds-stamp-btn-solid:hover, .ds-stamp-btn-solid:focus-visible { background: var(--red-deep, #8F3220); border-color: var(--red-deep, #8F3220); } .ds-stamp-btn-solid:focus-visible { outline: 2px solid var(--red, #B3402A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ruled Row",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "The log's data grammar: uppercase mono label, dotted leader, right-set bold value in tabular figures.",
+      "html": "<div class=\"ds-rule-row\"><span>Canoe routes</span><span class=\"ds-rule-fill\"></span><strong>2,400 km</strong></div>",
+      "css": ".ds-rule-row { display: flex; align-items: baseline; gap: 14px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; font-variant-numeric: tabular-nums; color: var(--ink, #17211A); } .ds-rule-row strong { font-weight: 700; } .ds-rule-fill { flex: 1 1 2rem; min-width: 2rem; border-bottom: 1px dotted color-mix(in srgb, currentColor 38%, transparent); transform: translateY(-0.3em); }"
+    },
+    {
+      "name": "Plate",
+      "kind": "card",
+      "refersTo": "plate",
+      "description": "A tipped-in photograph: matted, double-bordered, numbered in red, captioned in uppercase mono.",
+      "html": "<figure class=\"ds-plate\"><div class=\"ds-plate-img\"><svg viewBox=\"0 0 400 300\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><rect width=\"400\" height=\"300\" fill=\"#DFE8E1\"/><path d=\"M0 210 L120 90 L210 190 L290 120 L400 230 L400 300 L0 300 Z\" fill=\"#1E2B20\"/></svg></div><figcaption class=\"ds-plate-caption\"><span class=\"ds-plate-no\">Plate No. 04</span><span>The catch</span></figcaption><div class=\"ds-plate-body\"><h3>Fishing &amp; Hunting</h3><p>Cast for walleye, bass, and pike in some of Ontario's richest waters.</p></div></figure>",
+      "css": ".ds-plate { display: flex; flex-direction: column; max-width: 340px; background: var(--paper-mat, #F7FAF6); border: 1px solid color-mix(in srgb, var(--ink, #17211A) 24%, transparent); padding: 12px 12px 16px; box-shadow: 0 10px 26px -8px color-mix(in srgb, var(--spruce-deep, #131C15) 30%, transparent); } .ds-plate-img { border: 1px solid var(--ink, #17211A); overflow: hidden; aspect-ratio: 4 / 3; background: var(--paper-deep, #DFE8E1); } .ds-plate-img svg { width: 100%; height: 100%; display: block; } .ds-plate-caption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 12px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft, #47584C); font-variant-numeric: tabular-nums; } .ds-plate-no { color: var(--red, #B3402A); font-weight: 700; } .ds-plate-body { margin-top: 16px; order: 2; } .ds-plate-caption { order: 3; } .ds-plate-body h3 { font-family: 'Big Shoulders Display', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 1.65rem; line-height: 1; text-transform: uppercase; letter-spacing: 0.02em; margin: 0 0 8px; color: var(--ink, #17211A); } .ds-plate-body p { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 0.92rem; line-height: 1.65; color: var(--ink-soft, #47584C); margin: 0; }"
+    },
+    {
+      "name": "Portage Stamp",
+      "kind": "chip",
+      "refersTo": "portage-stamp",
+      "description": "Section-boundary mark: bordered red mono stamp, rotated -6 degrees, pressed into the route gutter.",
+      "html": "<div class=\"ds-portage-stamp\">P &middot; 02</div>",
+      "css": ".ds-portage-stamp { display: inline-block; font-family: 'Courier Prime', 'Courier New', monospace; font-weight: 700; font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red, #B3402A); border: 1.5px solid var(--red, #B3402A); padding: 3px 7px; background: var(--paper, #EDF2EE); transform: rotate(-6deg); white-space: nowrap; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Ledger Row",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "One line of a hand-kept register: bold name, dotted leader, red Open action that inks solid on hover.",
+      "html": "<ul class=\"ds-ledger\"><li><a href=\"#\"><span class=\"ds-ledger-name\">Marten River Lodge</span><span class=\"ds-ledger-fill\"></span><span class=\"ds-ledger-go\">Open &rarr;</span></a></li><li><a href=\"#\"><span class=\"ds-ledger-name\">Loon Lodge</span><span class=\"ds-ledger-note\">Seasonal</span><span class=\"ds-ledger-fill\"></span><span class=\"ds-ledger-go\">Open &rarr;</span></a></li></ul>",
+      "css": ".ds-ledger { list-style: none; margin: 0; padding: 0; min-width: 320px; border-top: 1px solid color-mix(in srgb, var(--ink, #17211A) 30%, transparent); font-family: 'Courier Prime', 'Courier New', monospace; } .ds-ledger li { border-bottom: 1px solid color-mix(in srgb, var(--ink, #17211A) 18%, transparent); } .ds-ledger a { display: flex; align-items: baseline; gap: 16px; padding: 16px 6px; text-decoration: none; color: var(--ink, #17211A); } .ds-ledger-name { font-weight: 700; font-size: 0.98rem; } .ds-ledger-note { font-style: italic; font-size: 0.8rem; color: var(--ink-soft, #47584C); white-space: nowrap; } .ds-ledger-fill { flex: 1 1 2rem; border-bottom: 1px dotted color-mix(in srgb, currentColor 38%, transparent); transform: translateY(-0.3em); } .ds-ledger-go { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--red, #B3402A); border: 1.5px solid transparent; padding: 3px 9px; white-space: nowrap; transition: background-color 0.12s linear, color 0.12s linear, border-color 0.12s linear; } .ds-ledger a:hover .ds-ledger-name { color: var(--red, #B3402A); } .ds-ledger a:hover .ds-ledger-go, .ds-ledger a:focus-visible .ds-ledger-go { background: var(--red, #B3402A); color: var(--paper, #EDF2EE); border-color: var(--red, #B3402A); }"
+    },
+    {
+      "name": "Nav Index Link",
+      "kind": "nav",
+      "refersTo": "label",
+      "description": "Numbered index-bar link on spruce-deep: paper-soft at rest, paper with a red underline on hover.",
+      "html": "<div class=\"ds-nav-strip\"><a class=\"ds-nav-link\" href=\"#\"><span class=\"ds-nav-no\">02</span>Activities</a><a class=\"ds-nav-link\" href=\"#\"><span class=\"ds-nav-no\">03</span>Places</a></div>",
+      "css": ".ds-nav-strip { display: inline-flex; gap: 30px; padding: 18px 24px; background: var(--spruce-deep, #131C15); } .ds-nav-link { font-family: 'Courier Prime', 'Courier New', monospace; font-weight: 700; font-size: 0.74rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--paper-soft, #AFC2B2); text-decoration: none; padding: 6px 2px; border-bottom: 2px solid transparent; transition: color 0.12s linear, border-color 0.12s linear; } .ds-nav-link:hover, .ds-nav-link:focus-visible { color: var(--paper, #EDF2EE); border-bottom-color: var(--red, #B3402A); } .ds-nav-no { color: var(--red-light, #E29A86); margin-right: 7px; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Widget Well",
+      "kind": "custom",
+      "refersTo": "widget-well",
+      "description": "Frame for a third-party register widget, shown here in its loading state; .loaded clears the label, .failed swaps it for the unavailable message.",
+      "html": "<div class=\"ds-widget-well\"></div>",
+      "css": ".ds-widget-well { position: relative; min-width: 320px; border: 1px solid color-mix(in srgb, var(--ink, #17211A) 28%, transparent); background: var(--paper-mat, #F7FAF6); padding: 22px; min-height: 130px; } .ds-widget-well::before { content: \"Loading the live register\\2026\"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft, #47584C); pointer-events: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Trip Log",
+    "overview": "The whole site is one continuous canoe-trip ledger: dated entries instead of marketing sections, tipped-in photo plates instead of hero images and card grids, ruled route data beside every claim. The surfaces are physical materials — spruce buckram (the dark board of the log's cover, textured with an inline SVG noise grain) and cool chart paper (a green-white ground with faint horizontal ruled lines every 35px). One canoe-hull-red route line is drawn down a reserved left gutter for the full height of the page, crossing a portage stamp at every section boundary, and the log closes on a single lantern-lit night page. The build deliberately refuses the tourism-site defaults: no full-bleed hero, no rounded cards, no soft pastel gradients.\n\nStates are binary and inked: an element is stamped on the page or it is not. Hover flips outline stamps to solid red in 0.12s linear — no soft fades, no translucent in-betweens. Quantities (2,400 km, coordinates, entry counts) always sit at the end of a dotted ruled row, set in tabular figures, like a line in a manifest.",
+    "keyCharacteristics": [
+      "Two voices only: Big Shoulders Display in heavy uppercase for headings; Courier Prime for every other word on the page.",
+      "One accent: canoe-hull red carries the route line, stamps, plate numbers, links, buttons, selection, and focus.",
+      "Square corners everywhere; borders and dotted rules do the structural work, not shadows or radius.",
+      "Materials, not surfaces: grained dark buckram for cover/winter/night pages, ruled chart paper for daytime entries.",
+      "Motion happens once, on arrival — ink-in, stamp settle, route draw — then the page holds still."
+    ],
+    "rules": [
+      { "name": "The One Red Line Rule", "body": "Red means route, data, or action. It is drawn in lines, borders, stamps, and type — never poured as a background field larger than a button.", "section": "colors" },
+      { "name": "The Cold Paper Rule", "body": "The light ground is cool green-white chart paper (#EDF2EE) with 1px ruled lines every 35px (ink at 6%). Never cream, never warm beige, never pure white.", "section": "colors" },
+      { "name": "The Lantern Rule", "body": "Lantern Gold exists only in the closing night page's radial glow. A second gold anywhere else breaks the log's ending.", "section": "colors" },
+      { "name": "The Two Voices Rule", "body": "Big Shoulders Display speaks only in headings, always uppercase, always heavy (700–800). Courier Prime says everything else. No third typeface, ever.", "section": "typography" },
+      { "name": "The Ruled Quantity Rule", "body": "Every factual claim gets a ruled row: uppercase mono label, dotted leader line (1px dotted currentColor at 38%, baseline-aligned via translateY(-0.3em)), right-set bold value in tabular figures. Claims never float in prose alone when a quantity exists.", "section": "typography" },
+      { "name": "The Tipped-In Rule", "body": "Only plates cast shadows, because only plates are physical objects sitting on the page. Buttons, wells, nav, and stamps are printed flat.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do put every quantity in a ruled row — dotted leader, tabular numerals, bold right-set value (The Ruled Quantity Rule).",
+      "Do treat photographs as plates: matted (12px), double-bordered, numbered in red, captioned in uppercase mono, at a fixed aspect ratio.",
+      "Do keep hover and active states binary — full flips to solid red or full inversions, 0.12s linear.",
+      "Do mark new sections with a portage stamp (gutter form ≥900px, inline meta-stamp form below) and keep them on the route line's path list.",
+      "Do box any white-ground logo on a paper chip with a hairline border when it sits on buckram.",
+      "Do draw hairlines with color-mix transparencies of ink (on paper) or paper (on buckram) so rules stay material-relative."
+    ],
+    "donts": [
+      "Don't use border-radius, ever — the log has no rounded corners.",
+      "Don't introduce a third typeface, a neutral UI sans, or lowercase display headings.",
+      "Don't pour red as a background larger than a button, and don't use Lantern Gold outside the night page's glow.",
+      "Don't warm the paper — no cream, beige, or pure-white grounds.",
+      "Don't shadow anything except plates; nav, buttons, wells, and stamps print flat.",
+      "Don't add looping or scroll-repeating animation; motion runs once on arrival, and the route draw is the only scroll-bound effect.",
+      "Don't restyle Whereabouts widget internals or move images off the Webflow CDN — both are bound constraints, framed by wells and plates instead."
+    ]
+  }
+}
