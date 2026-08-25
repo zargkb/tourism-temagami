@@ -134,7 +134,7 @@ A three-material palette — dark spruce board, cool chart paper, canoe-hull red
 - **Spruce Buckram** (#1E2B20): the dark board — hero cover and winter (freeze-up) section backgrounds, scrollbar thumb.
 - **Spruce Deep** (#131C15): the darkest board — fixed nav bar, night page background, night-button hover text.
 - **Chart Paper** (#EDF2EE): the light page ground and the text color on all red/dark fills. Cool and green-tinged, never cream.
-- **Paper Mat** (#F7FAF6): the brighter mat behind tipped-in plates, widget wells, and the events embed slot.
+- **Paper Mat** (#F7FAF6): the brighter mat behind tipped-in plates and widget wells.
 - **Paper Deep** (#DFE8E1): scrollbar track and the placeholder ground behind plate images while they load.
 - **Paper Soft** (#AFC2B2): muted ink on dark grounds — nav links at rest, meta rows and captions on buckram/night pages.
 - **Typewriter Ink** (#17211A): body text on paper. Ruled lines on chart paper are this ink at 6%.
@@ -190,15 +190,14 @@ The system is flat by conviction. Depth comes from material changes (buckram vs.
 
 ## Shapes
 
-Corners are square everywhere; `border-radius` does not appear in the stylesheet. Form language is drawn: solid 1px borders on plates and wells, 2px solid borders on stamp buttons, 1.5px borders on stamps and ledger actions, 2px dashed on the awaiting-embed slot, and 1px dotted leaders and dividers throughout. Rotation is the signature gesture, strictly rationed: portage stamps sit at −6° (inline meta stamps −4°, mobile Plan button −1.5°), and at most one plate per spread tilts −0.7° (`.tilt-l`; the hero plate shares the tilt). Hairline borders on dark grounds are drawn with `color-mix` transparencies of paper; on light grounds, of ink.
+Corners are square everywhere; `border-radius` does not appear in the stylesheet. Form language is drawn: solid 1px borders on plates and wells, 2px solid borders on stamp buttons, 1.5px borders on stamps and ledger actions, 2px dashed on the awaiting-embed slot, and 1px dotted leaders and dividers throughout. Rotation is the signature gesture, strictly rationed: portage stamps sit at −6° (inline meta stamps −4°), and at most one plate per spread tilts −0.7° (`.tilt-l`; the hero plate shares the tilt). Hairline borders on dark grounds are drawn with `color-mix` transparencies of paper; on light grounds, of ink.
 
 ## Components
 
 ### Stamp Buttons
 Rubber-stamp CTAs: uppercase Courier Prime 700, 0.82rem, 0.16em tracking, 15px 30px padding, square corners, `2px solid` border.
 - **Outline (default):** transparent fill, red border and text; hover/active floods solid red with paper text (0.12s linear).
-- **Solid (`stamp-btn-solid`):** red fill, paper text; hover darkens to red-deep. Used for the primary action per page (hero "Begin the route ↓", night "Plan Your Trip"). Nav variant is denser (11px 20px, 0.72rem).
-- **Night (`stamp-btn-night`):** paper border and text on dark; hover inverts to paper fill with spruce-deep text.
+- **Solid (`stamp-btn-solid`):** red fill, paper text; hover darkens to red-deep. Used for the primary action per page (hero “Begin the route ↓”).
 
 ### Ruled Rows
 The log's data grammar (`.rule-row` + `.rule-fill`): flex baseline row, 14px gap, uppercase 0.78rem mono at 0.12em tracking, tabular numerals, dotted leader filling the middle. Used for entry meta lines, the hero manifest, ledger facts (`<dl>` rows with bold right-set `<dd>`), data rows (red value, red-tinted leader at 55%), and register notes (red bold count).
@@ -210,7 +209,7 @@ Tipped-in photographs: paper-mat mat with 12px padding (16px bottom), 1px ink-mi
 Section-boundary marks in two forms. **Gutter form:** built by JS at each section's top in the route gutter — 0.6rem mono 700 uppercase, red text, 1.5px red border, paper background, rotated −6°; `on-dark` swaps to spruce-deep background with red-light ink for buckram sections. Labeled "P · 01" through "P · 05", closing with "Take-out". **Inline form (`.meta-stamp`):** the same stamp folded into entry-meta rows at ≤900px when the gutter narrows — 0.62rem, 2px 8px padding, −4° rotation, red-light on night pages.
 
 ### Navigation
-Fixed spruce-deep index bar: the Municipality logo boxed on a paper chip; numbered index links ("01 About") in 0.74rem mono 700 uppercase, paper-soft resting, paper + 2px red underline on hover; red-light entry numbers in tabular figures; a solid stamp CTA. At ≤900px it becomes a burger (2px paper-soft border, three 2px bars) opening a full-screen spruce-deep overlay sliding in from the right (0.3s ease-out): links jump to Big Shoulders 2rem over dotted dividers, and Plan Your Trip becomes a −1.5°-rotated solid red stamp. Body scroll locks while open.
+Fixed spruce-deep index bar: the Municipality logo boxed on a paper chip; numbered index links ("01 About") in 0.74rem mono 700 uppercase, paper-soft resting, paper + 2px red underline on hover; red-light entry numbers in tabular figures. At ≤900px it becomes a burger (2px paper-soft border, three 2px bars) opening a full-screen spruce-deep overlay sliding in from the right (0.3s ease-out): links jump to Big Shoulders 2rem over dotted dividers. Body scroll locks while open.
 
 ### Ledger Lists
 Hand-kept registers: borderless list with a 1px top rule and 1px ink-mix dividers (30%/18%). Each row is a baseline flex of bold name, optional italic note, dotted leader, and an uppercase red "Open →" action chip; hovering the row turns the name red and inks the chip solid red. No-link entries swap the chip for a dotted-bordered soft-ink "In town" tag.
@@ -218,11 +217,11 @@ Hand-kept registers: borderless list with a 1px top rule and 1px ink-mix divider
 ### Widget Wells
 Frames for third-party Whereabouts operator widgets: 1px ink-mix border on paper-mat, 22px padding, 130px min-height. A centered uppercase label reads "Loading the live register…" via `::before` until JS marks the well `loaded` (widget grew past 60px or populated its shadow root, polled every 700ms); after ~28s unresolved wells become `failed` and the label switches to "Register unavailable — please check back." Widget internals are third-party and not styled by this system.
 
-### Embed Slot
-The awaiting-events placeholder: 2px dashed ink-mix border on paper-mat, 64px 40px padding, red uppercase slot title, soft-ink description. Use for any promised-but-unmounted embed.
+### Marginalia
+Organic wear inked onto the paper grounds, rationed to five marks sitewide: a coffee-cup ring (About, upper right), a fish hook and a tracked-dirt cluster (Activities), and a smaller cup ring plus a dried-mud scuff (Places). Each is an inline SVG in warm browns (#7A4A28 coffee, #5B4A38/#6B5643 dirt) at 12–26% opacity, roughened with feTurbulence displacement, positioned absolute behind the content (z-index 0 under the entry-inner at z-index 1), `mix-blend-mode: multiply`, `pointer-events: none`, `aria-hidden`. At ≤900px the two Places marks hide and the rest shrink. Add new marks sparingly — wear is a seasoning, never a pattern fill.
 
 ### The Lantern Night Page
-The log's last page: spruce-deep ground with a fixed radial lantern glow (640×500px ellipse at 50%/34%, lamp at 24% → 8% → transparent), centered content column (780px), paper display title, paper-soft text, paired solid + night stamp CTAs, and a footer above a dotted paper rule with the boxed Tredco logo. This composition exists once, at the close.
+The log's last page: spruce-deep ground with a fixed radial lantern glow (640×500px ellipse at 50%/34%, lamp at 24% → 8% → transparent), centered content column (780px), paper display title, paper-soft text and a footer above a dotted paper rule with the boxed Tredco logo. This composition exists once, at the close.
 
 ### Motion Grammar
 One authored grammar, all riding `--ease-out: cubic-bezier(0.16, 1, 0.3, 1)`:

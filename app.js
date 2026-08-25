@@ -36,7 +36,7 @@
 
   /* ── Entries ink in on arrival ── */
   var inkTargets = document.querySelectorAll(
-    ".entry-title, .entry-meta, .entry-body, .ledger-facts, .plate, .plate-lead-text, .register, .embed-slot, .night-title, .night-text, .night-ctas, .hero-manifest, .hero-cta"
+    ".entry-title, .entry-meta, .entry-body, .ledger-facts, .plate, .plate-lead-text, .register, .night-title, .night-text, .hero-manifest, .hero-cta"
   );
   if (!reduceMotion && "IntersectionObserver" in window) {
     var io = new IntersectionObserver(
@@ -64,14 +64,13 @@
   var svg = document.querySelector(".route-svg");
   var path = document.querySelector(".route-path");
   var sections = Array.prototype.slice.call(
-    document.querySelectorAll("#about, #activities, #winter, #places, #events, #plan")
+    document.querySelectorAll("#about, #activities, #winter, #places, #plan")
   );
   var stampLabels = {
     about: "P · 01",
     activities: "P · 02",
     winter: "P · 03",
     places: "P · 04",
-    events: "P · 05",
     plan: "Take-out"
   };
   var stamps = [];

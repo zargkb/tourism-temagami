@@ -22,11 +22,6 @@ Any static host works. For GitHub Pages: Settings → Pages → deploy from the 
 - **Restaurants & Special Event Spaces** and the **Visitor Centre** are hand-kept ledgers in the HTML.
 - Photography and logos load from the existing Webflow CDN asset store.
 
-## Placeholders awaiting real values
-
-- `Plan Your Trip` and `Contact Us` buttons in the closing section link to `#` (`data-placeholder` attributes mark them) — set real destinations.
-- The Events section is a labelled slot for the Whereabouts events embed — replace the `.embed-slot` block with the embed code when ready.
-
 ## Design system
 
 Visual world: spruce buckram `#1E2B20`, chart paper `#EDF2EE`, canoe-hull red `#B3402A`; Big Shoulders Display (display caps) + Courier Prime (log voice). See `DESIGN.md` and `PRODUCT.md` for the recorded system and product context.

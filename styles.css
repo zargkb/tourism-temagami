@@ -105,8 +105,6 @@ img { max-width: 100%; display: block; }
 .stamp-btn:hover, .stamp-btn:active { background: var(--red); color: var(--paper); }
 .stamp-btn-solid { background: var(--red); color: var(--paper); }
 .stamp-btn-solid:hover, .stamp-btn-solid:active { background: var(--red-deep); color: var(--paper); border-color: var(--red-deep); }
-.stamp-btn-night { border-color: var(--paper); color: var(--paper); }
-.stamp-btn-night:hover, .stamp-btn-night:active { background: var(--paper); color: var(--spruce-deep); }
 
 /* ═══ NAVIGATION — the index bar ═══ */
 .nav {
@@ -136,8 +134,6 @@ img { max-width: 100%; display: block; }
 }
 .nav-index a:hover, .nav-index a:active { color: var(--paper); border-bottom-color: var(--red); }
 .nav-no { color: var(--red-light); margin-right: 7px; font-variant-numeric: tabular-nums; }
-.nav-plan { display: none; }
-.nav-cta { padding: 11px 20px; font-size: 0.72rem; }
 .nav-burger {
   display: none;
   appearance: none; -webkit-appearance: none;
@@ -152,7 +148,6 @@ img { max-width: 100%; display: block; }
   .nav { gap: 16px; padding: 8px 18px; }
   .nav-logo img { height: 38px; }
   .nav-burger { display: block; margin-left: auto; }
-  .nav-cta { display: none; }
   .nav-index {
     position: fixed; inset: var(--navh, 69px) 0 0 0;
     flex-direction: column; gap: 0;
@@ -169,19 +164,6 @@ img { max-width: 100%; display: block; }
     font-family: var(--display); font-weight: 700;
     font-size: 2rem; letter-spacing: 0.04em;
     border-bottom: none;
-  }
-  .nav-index li.nav-plan { display: block; border-bottom: none; padding-top: 34px; }
-  .nav-index .nav-plan a {
-    display: inline-block;
-    font-family: var(--mono); font-weight: 700;
-    font-size: 0.88rem; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--paper); background: var(--red);
-    border: 2px solid var(--red);
-    padding: 15px 26px;
-    transform: rotate(-1.5deg);
-  }
-  .nav-index .nav-plan a:hover, .nav-index .nav-plan a:active {
-    background: var(--red-deep); border-color: var(--red-deep); color: var(--paper);
   }
   body.nav-open { overflow: hidden; }
 }
@@ -220,7 +202,25 @@ img { max-width: 100%; display: block; }
 
 /* ═══ ENTRIES — shared section anatomy ═══ */
 .entry { position: relative; padding: 110px 48px 120px calc(var(--gutter) + 48px); }
-.entry-inner { max-width: 860px; margin: 0 auto; }
+.entry-inner { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; }
+
+/* ═══ MARGINALIA — the log's organic wear ═══ */
+.mark {
+  position: absolute; z-index: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+.mark-coffee { top: 64px; right: 5%; width: 170px; transform: rotate(8deg); }
+.mark-hook { top: 120px; right: 3.5%; width: 64px; transform: rotate(-24deg); }
+.mark-dirt { bottom: 48px; left: 2%; width: 210px; transform: rotate(-3deg); }
+.mark-coffee-sm { top: 37%; left: 1.5%; width: 116px; transform: rotate(-11deg); }
+.mark-scuff { bottom: 130px; right: 4%; width: 190px; transform: rotate(6deg); }
+@media (max-width: 900px) {
+  .mark-coffee { width: 120px; top: 40px; right: 4%; }
+  .mark-hook { width: 46px; top: 84px; right: 5%; }
+  .mark-dirt { width: 150px; bottom: 30px; }
+  .mark-coffee-sm, .mark-scuff { display: none; }
+}
 .entry-inner.wide { max-width: 1220px; }
 
 .entry-title {
@@ -438,20 +438,6 @@ img { max-width: 100%; display: block; }
 .ledger-facts .rule-row { padding: 10px 0; color: var(--ink-soft); }
 .ledger-facts dd { font-weight: 700; color: var(--ink); text-align: right; }
 
-/* ═══ EVENTS — the waiting page ═══ */
-.embed-slot {
-  border: 2px dashed color-mix(in srgb, var(--ink) 38%, transparent);
-  background: var(--paper-mat);
-  padding: 64px 40px;
-}
-.embed-slot-title {
-  font-weight: 700; font-size: 0.85rem;
-  letter-spacing: 0.16em; text-transform: uppercase;
-  color: var(--red);
-  margin-bottom: 12px;
-}
-.embed-slot-desc { color: var(--ink-soft); font-size: 0.92rem; max-width: 52ch; }
-
 /* ═══ THE LANTERN — last page ═══ */
 .night {
   background-color: var(--spruce-deep);
@@ -480,9 +466,8 @@ img { max-width: 100%; display: block; }
 }
 .night-text {
   color: var(--paper-soft);
-  max-width: 52ch; margin: 0 auto 52px;
+  max-width: 52ch; margin: 0 auto;
 }
-.night-ctas { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
 
 .footer { margin-top: 120px; padding-top: 40px; border-top: 1px dotted color-mix(in srgb, var(--paper) 30%, transparent); }
 .footer-logo {
@@ -530,8 +515,6 @@ img { max-width: 100%; display: block; }
   .hero-manifest dd, .ledger-facts dd { flex: 0 0 100%; text-align: left; padding-left: 0; }
   .ledger-list a, .ledger-list li.no-link { flex-wrap: wrap; row-gap: 4px; }
   .ledger-note { white-space: normal; width: 100%; order: 3; }
-  .night-ctas { flex-direction: column; align-items: center; }
-  .night-ctas .stamp-btn { width: 100%; max-width: 300px; text-align: center; }
 }
 
 /* ═══ REDUCED MOTION ═══ */
