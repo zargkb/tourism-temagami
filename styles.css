@@ -496,6 +496,65 @@ img { max-width: 100%; display: block; }
   padding: 24px;
   min-height: 130px;
 }
+
+/* Theme bridge into the Whereabouts shadow DOM: the widget's Panda tokens
+   live on :host, so host-level custom properties re-ink the whole register.
+   Internals stay third-party; only tokens are ours. */
+.widget-well whereabouts-operators-widget {
+  /* two voices of the survey */
+  --wa-fonts-heading: "Alegreya", Georgia, serif;
+  --wa-fonts-body: "Alegreya", Georgia, serif;
+  --wa-fonts-sans: "Alegreya", Georgia, serif;
+  --wa-fonts-mono: "Alegreya", Georgia, serif;
+  /* neutral ink scale → pine ink over map paper */
+  --wa-colors-ink-0: #FCFBF5;
+  --wa-colors-ink-100: #F8F6EE;
+  --wa-colors-ink-200: #F0EDDE;
+  --wa-colors-ink-300: #E5E1CE;
+  --wa-colors-ink-400: #C6C8B4;
+  --wa-colors-ink-500: #9CA894;
+  --wa-colors-ink-600: #6E8073;
+  --wa-colors-ink-700: #55685F;
+  --wa-colors-ink-800: #3E564B;
+  --wa-colors-ink-900: #2E4840;
+  --wa-colors-ink-1000: #22403A;
+  --wa-colors-white: #FCFBF5;
+  --wa-colors-black: #22403A;
+  /* accents → the survey's inks: lake blue, route red, pine green */
+  --wa-colors-blue-100: #EAF0F3;
+  --wa-colors-blue-200: #D3E0E7;
+  --wa-colors-blue-400: #6E93A9;
+  --wa-colors-blue-600: #31536B;
+  --wa-colors-blue-800: #244054;
+  --wa-colors-red-100: #F7E7E2;
+  --wa-colors-red-200: #EDCFC6;
+  --wa-colors-red-400: #C1664F;
+  --wa-colors-red-600: #9E3B24;
+  --wa-colors-red-800: #7E2E1B;
+  --wa-colors-green-100: #E4EAE4;
+  --wa-colors-green-200: #CFDACF;
+  --wa-colors-green-400: #6F8B7B;
+  --wa-colors-green-600: #3E5F52;
+  --wa-colors-green-800: #22403A;
+  --wa-colors-cream-100: #FAF8F0;
+  --wa-colors-cream-200: #F2EFE4;
+  --wa-colors-cream-400: #D9D4C0;
+  --wa-colors-cream-600: #8E8871;
+  --wa-colors-cream-800: #5E5A48;
+  /* square-corner rule */
+  --wa-radii-25: 0; --wa-radii-50: 0; --wa-radii-75: 0; --wa-radii-100: 0;
+  --wa-radii-150: 0; --wa-radii-200: 0; --wa-radii-250: 0; --wa-radii-300: 0; --wa-radii-400: 0;
+  --wa-radii-xs: 0; --wa-radii-sm: 0; --wa-radii-md: 0; --wa-radii-lg: 0;
+  --wa-radii-xl: 0; --wa-radii-2xl: 0; --wa-radii-3xl: 0; --wa-radii-4xl: 0;
+  --wa-radii-full: 2px;
+  /* drawn depth, ink-tinted */
+  --wa-shadows-25: 0 2px 6px -2px rgba(34, 64, 58, 0.22);
+  --wa-shadows-50: 0 3px 8px -3px rgba(34, 64, 58, 0.24);
+  --wa-shadows-100: 0 4px 10px -4px rgba(34, 64, 58, 0.26);
+  --wa-shadows-200: 0 6px 14px -5px rgba(34, 64, 58, 0.28);
+  --wa-shadows-300: 0 8px 18px -6px rgba(34, 64, 58, 0.3);
+  --wa-shadows-400: 0 10px 22px -8px rgba(34, 64, 58, 0.32);
+}
 .widget-well::before {
   content: "Loading the live register…";
   position: absolute; inset: 0;
