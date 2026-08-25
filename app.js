@@ -1,6 +1,6 @@
-/* Tourism Temagami — The Trip Log
-   One authored motion grammar: the route line draws with the reader,
-   portage stamps ink in as sections are passed, entries settle onto the page. */
+/* Tourism Temagami — The Route Map
+   One authored motion grammar: the red route draws with the reader,
+   portage stamps ink in as sheets are passed, entries survey onto the page. */
 (function () {
   "use strict";
 
@@ -36,7 +36,7 @@
 
   /* ── Entries ink in on arrival ── */
   var inkTargets = document.querySelectorAll(
-    ".entry-title, .entry-meta, .entry-body, .ledger-facts, .plate, .plate-lead-text, .register, .night-title, .night-text, .hero-manifest, .hero-cta"
+    ".entry-title, .entry-meta, .entry-body, .ledger-facts, .plate, .plate-lead-text, .register, .close-title, .close-text"
   );
   if (!reduceMotion && "IntersectionObserver" in window) {
     var io = new IntersectionObserver(
@@ -103,7 +103,6 @@
     stamps = sections.map(function (sec) {
       var el = document.createElement("div");
       el.className = "portage-stamp";
-      if (sec.id === "winter" || sec.id === "plan") el.classList.add("on-dark");
       el.textContent = stampLabels[sec.id] || "P";
       el.style.top = sec.offsetTop + 26 + "px";
       gutter.appendChild(el);

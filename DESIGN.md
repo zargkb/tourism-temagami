@@ -1,254 +1,245 @@
 ---
 name: Tourism Temagami
-description: Official destination site for Temagami, Northeastern Ontario, composed as one continuous canoe-trip logbook.
+description: Official destination site for Temagami, Northeastern Ontario, drawn as a hand-inked canoe-route survey.
 colors:
-  spruce: "#1E2B20"
-  spruce-deep: "#131C15"
-  paper: "#EDF2EE"
-  paper-mat: "#F7FAF6"
-  paper-deep: "#DFE8E1"
-  paper-soft: "#AFC2B2"
-  ink: "#17211A"
-  ink-soft: "#47584C"
-  red: "#B3402A"
-  red-deep: "#8F3220"
-  red-light: "#E29A86"
-  lamp: "#E8B04B"
-  buckram-plate: "#1A2620"
+  paper: "#F2EFE4"
+  paper-bright: "#F8F6EE"
+  paper-deep: "#E7E2D2"
+  plate-white: "#FCFBF5"
+  ink: "#22403A"
+  ink-soft: "#55685F"
+  red: "#9E3B24"
+  red-deep: "#7E2E1B"
+  blue: "#31536B"
+  ice: "#EEF2F2"
 typography:
   display:
-    fontFamily: "Big Shoulders Display, Arial Narrow, sans-serif"
-    fontSize: "clamp(4.2rem, 11vw, 9rem)"
-    fontWeight: 800
-    lineHeight: 0.86
-    letterSpacing: "0.015em"
-  headline:
-    fontFamily: "Big Shoulders Display, Arial Narrow, sans-serif"
-    fontSize: "clamp(2.6rem, 5.4vw, 4.6rem)"
-    fontWeight: 800
-    lineHeight: 0.95
-    letterSpacing: "0.01em"
-  title:
-    fontFamily: "Big Shoulders Display, Arial Narrow, sans-serif"
-    fontSize: "1.65rem"
+    fontFamily: "Amatic SC, cursive"
+    fontSize: "clamp(5rem, 13vw, 11rem)"
     fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "0.02em"
+    lineHeight: 0.85
+    letterSpacing: "0.06em"
+  headline:
+    fontFamily: "Amatic SC, cursive"
+    fontSize: "clamp(3.2rem, 6.5vw, 5.4rem)"
+    fontWeight: 700
+    lineHeight: 0.92
+    letterSpacing: "0.03em"
+  title:
+    fontFamily: "Amatic SC, cursive"
+    fontSize: "2.1rem"
+    fontWeight: 700
+    lineHeight: 0.95
+    letterSpacing: "0.04em"
   body:
-    fontFamily: "Courier Prime, Courier New, monospace"
-    fontSize: "1rem"
+    fontFamily: "Alegreya, Georgia, serif"
+    fontSize: "1.06rem"
     fontWeight: 400
-    lineHeight: 1.75
+    lineHeight: 1.7
   label:
-    fontFamily: "Courier Prime, Courier New, monospace"
-    fontSize: "0.78rem"
-    fontWeight: 400
-    lineHeight: 1.75
-    letterSpacing: "0.12em"
-rounded:
-  none: "0px"
+    fontFamily: "Alegreya, Georgia, serif"
+    fontSize: "0.82rem"
+    fontWeight: 500
+    lineHeight: 1.7
+    letterSpacing: "0.14em"
 spacing:
   gutter: "76px"
-  gutter-narrow: "18px"
-  entry-top: "110px"
-  entry-bottom: "120px"
-  plate-gap: "30px"
-  plate-mat: "12px"
+  sheet-pad: "64px"
+  section-y: "96px"
+  grid-gap: "30px"
+  row-gap: "14px"
 components:
-  button-stamp:
-    backgroundColor: "transparent"
-    textColor: "{colors.red}"
-    rounded: "{rounded.none}"
-    padding: "15px 30px"
-  button-stamp-hover:
+  button-blaze:
     backgroundColor: "{colors.red}"
     textColor: "{colors.paper}"
-  button-stamp-solid:
-    backgroundColor: "{colors.red}"
-    textColor: "{colors.paper}"
-    rounded: "{rounded.none}"
-    padding: "15px 30px"
-  button-stamp-solid-hover:
+    typography: "{typography.title}"
+    rounded: "0"
+    padding: "12px 30px 10px"
+  button-blaze-hover:
     backgroundColor: "{colors.red-deep}"
-    textColor: "{colors.paper}"
-  button-stamp-night:
-    backgroundColor: "transparent"
-    textColor: "{colors.paper}"
-    rounded: "{rounded.none}"
-    padding: "15px 30px"
-  button-stamp-night-hover:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.spruce-deep}"
-  plate:
-    backgroundColor: "{colors.paper-mat}"
+  nav-link:
     textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    padding: "12px 12px 16px"
-  plate-dark:
-    backgroundColor: "{colors.buckram-plate}"
-    textColor: "{colors.paper}"
-    rounded: "{rounded.none}"
-    padding: "12px 12px 16px"
-  widget-well:
-    backgroundColor: "{colors.paper-mat}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    padding: "22px"
-  portage-stamp:
-    backgroundColor: "{colors.paper}"
+    padding: "4px 2px"
+  nav-link-hover:
     textColor: "{colors.red}"
-    rounded: "{rounded.none}"
-    padding: "3px 7px"
+  portage-stamp:
+    textColor: "{colors.red}"
+    backgroundColor: "{colors.paper}"
+    padding: "0 8px"
+  sheet:
+    backgroundColor: "{colors.paper-bright}"
+    textColor: "{colors.ink}"
+    rounded: "0"
+    padding: "64px 64px 72px"
 ---
 
 # Design System: Tourism Temagami
 
 ## Overview
 
-**Creative North Star: "The Trip Log"**
+**Creative North Star: "The Canoe-Route Survey"**
 
-The whole site is one continuous canoe-trip ledger: dated entries instead of marketing sections, tipped-in photo plates instead of hero images and card grids, ruled route data beside every claim. The surfaces are physical materials — spruce buckram (the dark board of the log's cover, textured with an inline SVG noise grain) and cool chart paper (a green-white ground with faint horizontal ruled lines every 35px). One canoe-hull-red route line is drawn down a reserved left gutter for the full height of the page, crossing a portage stamp at every section boundary, and the log closes on a single lantern-lit night page. The build deliberately refuses the tourism-site defaults: no full-bleed hero, no rounded cards, no soft pastel gradients.
+The whole site is one hand-inked survey of Temagami canoe country, drawn in the tradition of the old paddling guides. The page is the map paper itself — a warm cream sheet with a faint hand-drawn contour field running edge to edge — and every section is a neatline-framed survey sheet laid on that paper. A single red route line travels the left gutter down the entire document, drawing itself as the reader scrolls and stamping a portage mark at every sheet boundary. The hero is not a photograph: it is an authored SVG chart of Lake Temagami with water lining, contour hatching, a compass rose, a chart key, and a hand-lettered "Fig. 01 · not to scale" note.
 
-States are binary and inked: an element is stamped on the page or it is not. Hover flips outline stamps to solid red in 0.12s linear — no soft fades, no translucent in-betweens. Quantities (2,400 km, coordinates, entry counts) always sit at the end of a dotted ruled row, set in tabular figures, like a line in a manifest.
+The voice is two hands on one document: Amatic SC, a tall hand-lettered condensed script, does all display lettering, stamps, buttons, and navigation in bold uppercase; Alegreya, a warm guidebook serif, carries everything meant to be read — body text, ruled meta rows, and the italic water labels on the chart. Photography appears only as "plates": white-matted field photographs with Fig.-numbered captions, occasionally tilted a fraction of a degree as if pasted in. Organic wear is kept deliberately — coffee rings, a fish hook, tracked dirt, a mud scuff sit in the sheet margins, multiply-blended into the paper.
+
+The world rejects the tourism-site defaults it was built against: no photo hero with cards on top, no generic interactive map widget, no rounded corners, no gradients, no pure white or pure black anywhere.
 
 **Key Characteristics:**
-- Two voices only: Big Shoulders Display in heavy uppercase for headings; Courier Prime for every other word on the page.
-- One accent: canoe-hull red carries the route line, stamps, plate numbers, links, buttons, selection, and focus.
-- Square corners everywhere; borders and dotted rules do the structural work, not shadows or radius.
-- Materials, not surfaces: grained dark buckram for cover/winter/night pages, ruled chart paper for daytime entries.
-- Motion happens once, on arrival — ink-in, stamp settle, route draw — then the page holds still.
+- Everything is ink on paper: two paper tones, one ink, one accent red, one water blue.
+- The red route line and its portage stamps are the site's connective tissue and its only scroll-driven motion.
+- Sheets are framed by a double-rule neatline (border plus inset box-shadow rules), never by drop-shadow cards.
+- Hand-lettered uppercase display against italic-serif cartographic labels.
+- Square corners everywhere; slight rotations (stamps, plates, hero title) supply the hand-made warmth instead.
+- Organic wear marks are a feature, not noise — kept from the field, blended into the paper.
 
 ## Colors
 
-A three-material palette — dark spruce board, cool chart paper, canoe-hull red — with a single gold exception on the last page.
+An ink-on-paper palette: two warm paper tones under one pine-dark ink, with a single route red for action and a lake blue reserved for water and winter.
 
 ### Primary
-- **Canoe-Hull Red** (#B3402A): the log's only accent. The route line, portage stamps, plate numbers, stamp buttons, ledger "Open →" actions, hovered scrollbar thumb, text selection, and focus outlines. It marks route, data, and action — never large decorative fields.
-- **Hull Red Deep** (#8F3220): the pressed state — solid stamp buttons darken to it on hover/active.
-- **Hull Red Light** (#E29A86): red's legible form on dark buckram — nav entry numbers, dark portage stamps, dark plate numbers.
+- **Route Red** (#9E3B24): the canoe route. Draws the gutter route line and the hero chart's route; marks Fig. numbers, portage stamps, nav hover state, link hover, "Open →" affordances, focus rings, and text selection. It is the page's only warm color and always means "the route / take action."
+- **Route Red Deep** (#7E2E1B): pressed and hover state of the blaze button; the button's own border. Never used at rest elsewhere.
 
 ### Secondary
-- **Lantern Gold** (#E8B04B): appears exactly once, as the radial lantern glow on the closing night page (at 24% → 8% → transparent). Never used as text, border, or button color.
+- **Lake Blue** (#31536B): water and winter only. Fills and lines the lake on the hero chart (at 0.16 fill-opacity with the waterline pattern over it), colors the italic water labels, and takes over the winter sheet — its neatline, Fig. numbers, and ice-hatch pattern.
+- **Ice Sheet** (#EEF2F2): the winter sheet's cold paper, overlaid with a 45°-rotated blue ice-hatch line pattern (stroke #31536B at 0.10 opacity, 26px repeat).
 
 ### Neutral
-- **Spruce Buckram** (#1E2B20): the dark board — hero cover and winter (freeze-up) section backgrounds, scrollbar thumb.
-- **Spruce Deep** (#131C15): the darkest board — fixed nav bar, night page background, night-button hover text.
-- **Chart Paper** (#EDF2EE): the light page ground and the text color on all red/dark fills. Cool and green-tinged, never cream.
-- **Paper Mat** (#F7FAF6): the brighter mat behind tipped-in plates and widget wells.
-- **Paper Deep** (#DFE8E1): scrollbar track and the placeholder ground behind plate images while they load.
-- **Paper Soft** (#AFC2B2): muted ink on dark grounds — nav links at rest, meta rows and captions on buckram/night pages.
-- **Typewriter Ink** (#17211A): body text on paper. Ruled lines on chart paper are this ink at 6%.
-- **Ink Soft** (#47584C): secondary ink — meta rows, plate captions, plate body copy, loading labels.
-- **Buckram Plate** (#1A2620): the mat of dark plates on the freeze-up spread (the one tokenless hex in the stylesheet, recorded here).
+- **Map Paper** (#F2EFE4): the page ground. Carries the faint contour-field background SVG (ink strokes at 0.055 opacity, 420px tile). Also the text color on red surfaces (button, selection).
+- **Paper Bright** (#F8F6EE): sheet surfaces — every `.entry-inner`, the cartouche, the chart key, logo mats.
+- **Plate White** (#FCFBF5): the whitest tone, reserved for photograph mats (plates) and widget wells; reads as a pasted-in card against the sheet.
+- **Paper Deep** (#E7E2D2): recessed paper — image placeholders behind loading photos, the scrollbar track.
+- **Pine Ink** (#22403A): all text, all neatlines, all chart linework. The single drawing ink.
+- **Ink Soft** (#55685F): secondary ink — meta rows, captions, plate body copy, footer lines, register notes.
 
 ### Named Rules
-**The One Red Line Rule.** Red means route, data, or action. It is drawn in lines, borders, stamps, and type — never poured as a background field larger than a button.
+**The One Route Rule.** Route red is scarce and always means the route or the action: route line, stamps, Fig. numbers, hovers, the one button. It never tints a background larger than a button.
 
-**The Cold Paper Rule.** The light ground is cool green-white chart paper (#EDF2EE) with 1px ruled lines every 35px (ink at 6%). Never cream, never warm beige, never pure white.
+**The Water Blue Rule.** Lake blue appears only where there is water or ice: the chart's lake, water labels, and the winter sheet's variant. It is never a second accent on summer sheets.
 
-**The Lantern Rule.** Lantern Gold exists only in the closing night page's radial glow. A second gold anywhere else breaks the log's ending.
+**The Faded Rule Rule.** Hairlines and dotted rules are never full-strength ink; they are mixed down with `color-mix(in srgb, currentColor/ink N%, transparent)` at 25–55%, so every rule reads as a drawn line, not a UI border.
 
 ## Typography
 
-**Display Font:** Big Shoulders Display (with Arial Narrow, sans-serif) — weights 600/700/800 loaded; 700 and 800 used.
-**Body Font:** Courier Prime (with Courier New, monospace) — 400, 700, and 400 italic loaded and used.
+**Display Font:** Amatic SC (with cursive fallback) — Google Fonts, weights 400/700 loaded, only 700 used.
+**Body Font:** Alegreya (with Georgia, serif) — weights 400/500/700 plus italics 400/500.
 
-**Character:** A field ledger written by someone with a rubber stamp kit: towering condensed uppercase headings pressed onto the page, with every other word — body, labels, captions, buttons, navigation — in the typewriter's monospace log voice. There is no third face and no neutral UI sans anywhere.
+**Character:** A surveyor's hand and a guidebook's voice. Amatic SC is tall, narrow, uppercase, hand-lettered — it letters the map. Alegreya is warm and bookish — it writes the guide. Nothing else appears.
 
 ### Hierarchy
-- **Display** (800, clamp(4.2rem, 11vw, 9rem), 0.86 line-height, uppercase): the hero title only — TEMAGAMI stamped across the cover.
-- **Headline** (800, clamp(2.6rem, 5.4vw, 4.6rem), 0.95, uppercase, `text-wrap: balance`): entry titles (h2). The night page variant runs clamp(2.8rem, 6vw, 5.4rem).
-- **Title** (700, 1.65rem, 1.0, uppercase): plate headings (h3). Scales up for lead plates (clamp(1.9rem, 3vw, 2.7rem)) and register titles (clamp(1.7rem, 2.6vw, 2.4rem)).
-- **Body** (400, 1rem, 1.75): Courier Prime running text. Entry bodies cap at 62ch; ledger notes are the only italic use.
-- **Label** (400–700, 0.78rem, 0.12em tracking, uppercase, `font-variant-numeric: tabular-nums`): the ruled-row grammar — entry meta, manifests, data rows. Denser cousins: plate captions 0.72rem, nav links 0.74rem/700/0.16em, buttons 0.82rem/700/0.16em, portage stamps 0.6–0.62rem/700/0.1em.
+- **Display** (700, clamp(5rem, 13vw, 11rem), 0.85): the hero title only, rotated -2° over the chart, with a four-way paper text-shadow halo so it stays legible over linework (a recorded legibility adaptation).
+- **Headline** (700, clamp(3.2rem, 6.5vw, 5.4rem), 0.92): sheet titles (`.entry-title`); the take-out close title runs clamp(3.4rem, 7vw, 6rem).
+- **Title** (700, 2.1rem, 0.95): plate headings; the lead plate scales to clamp(2.6rem, 4vw, 3.6rem), register titles to clamp(2.2rem, 3.4vw, 3rem).
+- **Body** (400, 1.06rem, 1.7): all reading copy; about body at 1.08rem, max 62ch. Plate body copy drops to 0.98rem in ink-soft.
+- **Label** (500, 0.82rem, 0.14em tracking, uppercase, tabular-nums): the ruled rows — sheet meta lines, manifests, fact ledgers. Alegreya uppercase with a dotted rule-fill between the two ends of each row.
 
 ### Named Rules
-**The Two Voices Rule.** Big Shoulders Display speaks only in headings, always uppercase, always heavy (700–800). Courier Prime says everything else. No third typeface, ever.
+**The Two Hands Rule.** Amatic SC is always 700, always uppercase, always tracked (0.03–0.16em); it never sets running text. Alegreya sets everything read; it never sets a heading.
 
-**The Ruled Quantity Rule.** Every factual claim gets a ruled row: uppercase mono label, dotted leader line (`1px dotted` currentColor at 38%, baseline-aligned via `translateY(-0.3em)`), right-set bold value in tabular figures. Claims never float in prose alone when a quantity exists.
+**The Water Italic Rule.** Labels on water are always italic Alegreya (cartographic convention): chart water labels, chart-key entries, ledger notes, and the hero tag / close text.
+
+**The Tabular Figure Rule.** Any row that carries numbers (rule rows, stamps, Fig. captions, nav numerals) sets `font-variant-numeric: tabular-nums`.
 
 ## Layout
 
-The page is a single vertical logbook with a reserved route gutter. A fixed `--gutter` (76px desktop, 18px at ≤900px) is held on the left edge of every section for the full-height red route line; all entries pad left by `gutter + 48px` (desktop) or `gutter + 20px` (mobile).
+The page is a single vertical survey. A fixed left **route gutter** (76px; 18px under 900px) reserves the margin where the red route line and portage stamps live; all section padding clears it (`padding-left: calc(var(--gutter) + 48px)`, +10px on mobile).
 
-- **Entries (sections):** `padding: 110px 48px 120px` desktop, `84px 24px 90px` at ≤900px. Content columns: 860px max for prose entries, 1220px for `wide` spreads (activities, winter, places).
-- **Hero:** `min-height: 100svh`, two-column grid (1.04fr / 0.96fr, 64px gap) — text left, tipped-in plate right; collapses to one column at ≤900px.
-- **Plate spreads:** a lead story grid (7fr / 5fr, 44px gap, items aligned `end`) followed by a 6-column plate grid, 30px gap — first two plates span 3 columns, the rest span 2. At ≤1080px all plates span 3; at ≤900px everything is one column. The winter spread uses a 2-column variant (`plate-grid.two`).
-- **Breakpoints:** 1080px (plate grid loosens), 900px (gutter narrows to 18px, gutter stamps swap to inline meta stamps, nav collapses to burger overlay, grids stack), 560px (ruled rows shrink to 0.68rem and wrap, manifest values drop below their labels left-aligned, ledger rows wrap, night CTAs stack full-width to 300px max).
-- **Fixed nav:** dark spruce-deep index bar, `scroll-padding-top: 92px` keeps anchors clear of it; its measured height feeds the mobile overlay seam via `--navh`.
+Sections are **sheets**: `.entry` provides 96px/104px vertical air, and `.entry-inner` is the framed sheet — max-width 900px for prose sheets, 1260px for `.wide` plate and register sheets, centered, padded 64px (40px/26px under 900px).
+
+Inside the wide sheets:
+- **Plate lead**: a 7fr/5fr grid (44px gap, items aligned end) pairing a 3:2 lead photograph with its text and a red-ruled data row.
+- **Plate grid**: 6-column grid, 30px gap; the first two plates span 3 columns, the rest span 2. Under 1080px everything spans 3 (two-up); under 900px it is single-column. Winter uses `.plate-grid.two`, a plain two-column variant.
+- **Registers** stack with 84px between them (60px mobile).
+
+The fixed nav is a paper strip bottom-ruled in ink (2px) with a stacked paper seam shadow; `scroll-padding-top: 92px` keeps anchors clear of it. Breakpoints observed: **1080px** (plate grid two-up), **900px** (gutter collapse, burger nav, single column, chart key hidden, inline meta-stamps appear), **560px** (rule rows shrink and wrap; ledger notes wrap full-width).
+
+**The Gutter Rule.** Nothing but the route line and portage stamps occupies the gutter; content never crosses into it.
 
 ## Elevation & Depth
 
-The system is flat by conviction. Depth comes from material changes (buckram vs. chart paper), 1px borders, and dotted rules — not shadows. The single exception: tipped-in plates cast a soft drop shadow to read as physical photographs mounted on the page.
+Depth is drawn, not cast. Surfaces sit flat on the paper and are separated by **neatlines** — an ink border plus inset box-shadow rules that read as a double-ruled map frame (see Shapes). Real shadows exist in exactly three places, all soft and ink-tinted rather than black:
 
 ### Shadow Vocabulary
-- **Plate lift** (`box-shadow: 0 10px 26px -8px` spruce-deep at 30%): under every light plate.
-- **Dark plate lift** (`box-shadow: 0 12px 30px -8px rgba(0,0,0,0.5)`): under dark plates on buckram spreads.
+- **Plate lift** (`box-shadow: 0 10px 24px -10px color-mix(in srgb, var(--ink) 45%, transparent)`): under plates only — the pasted-photograph effect.
+- **Cartouche lift** (`0 10px 26px -12px color-mix(in srgb, var(--ink) 50%, transparent)`, appended after its neatline insets): the hero cartouche floats slightly off the chart.
+- **Nav seam** (`0 2px 0 0 var(--paper), 0 3px 0 0 color-mix(in srgb, var(--ink) 35%, transparent)`): a hard 1px double-rule seam, not a blur — the nav is a strip of the same paper.
 
 ### Named Rules
-**The Tipped-In Rule.** Only plates cast shadows, because only plates are physical objects sitting on the page. Buttons, wells, nav, and stamps are printed flat.
+**The Drawn Depth Rule.** New surfaces get a neatline, not a shadow. A soft ink-tinted lift shadow is permitted only for the pasted-in artifacts (plates, the cartouche). Never a black or offset decorative shadow.
 
 ## Shapes
 
-Corners are square everywhere; `border-radius` does not appear in the stylesheet. Form language is drawn: solid 1px borders on plates and wells, 2px solid borders on stamp buttons, 1.5px borders on stamps and ledger actions, 2px dashed on the awaiting-embed slot, and 1px dotted leaders and dividers throughout. Rotation is the signature gesture, strictly rationed: portage stamps sit at −6° (inline meta stamps −4°), and at most one plate per spread tilts −0.7° (`.tilt-l`; the hero plate shares the tilt). Hairline borders on dark grounds are drawn with `color-mix` transparencies of paper; on light grounds, of ink.
+Square everything: **border-radius is 0 on every element** — buttons, sheets, plates, wells, stamps, images. The hand-made warmth comes from rotation and drawn irregularity instead:
+
+- **Neatline frames**: the signature surface treatment. A 1.5px ink border with inset box-shadows building an inner rule — sheets use `inset 0 0 0 5px var(--paper-bright), inset 0 0 0 6px color-mix(in srgb, var(--ink) 45%, transparent)`; the chart key and widget wells use tighter 3px/4px insets; the cartouche 4px/5px. The winter sheet swaps ink for blue at 55%.
+- **Rotation as texture**: portage stamps rest at -6° (inline meta-stamps -4°), one plate per grid tilts -0.7° (`.tilt-l`), the hero title -2°, the Fig. note -2°.
+- **Hand filters**: authored SVG linework passes through an feTurbulence + feDisplacementMap "hand" filter (chart: baseFrequency 0.012, scale 7; wear marks use rougher per-mark variants) so no line is ruler-straight.
+- **Dotted and dashed rules**: rule-fills are 1px dotted; hand-kept list rows are solid hairlines at 25% ink; the mobile nav uses dotted row separators.
+
+**The Square Corner Rule.** No border-radius, ever. If a shape must soften, it rotates or gets the hand filter instead.
 
 ## Components
 
-### Stamp Buttons
-Rubber-stamp CTAs: uppercase Courier Prime 700, 0.82rem, 0.16em tracking, 15px 30px padding, square corners, `2px solid` border.
-- **Outline (default):** transparent fill, red border and text; hover/active floods solid red with paper text (0.12s linear).
-- **Solid (`stamp-btn-solid`):** red fill, paper text; hover darkens to red-deep. Used for the primary action per page (hero “Begin the route ↓”).
+### Blaze Button (`.blaze-btn`)
+The page's only button — the trail marker.
+- **Shape:** square, 2px border in red-deep.
+- **Primary:** route red fill, map-paper text; Amatic SC 700 at 1.5rem, 0.14em tracking, uppercase; padding 12px 30px 10px.
+- **Hover / Active:** fill snaps to red-deep in 0.12s linear — binary, no lift, no scale.
 
-### Ruled Rows
-The log's data grammar (`.rule-row` + `.rule-fill`): flex baseline row, 14px gap, uppercase 0.78rem mono at 0.12em tracking, tabular numerals, dotted leader filling the middle. Used for entry meta lines, the hero manifest, ledger facts (`<dl>` rows with bold right-set `<dd>`), data rows (red value, red-tinted leader at 55%), and register notes (red bold count).
+### Ruled Row (`.rule-row`)
+The survey's margin note: an uppercase Alegreya label row (0.82rem, 0.14em, tabular-nums) with a dotted `.rule-fill` leader stretching between left and right entries (nudged up -0.3em to sit like a baseline rule). Used for sheet meta lines, the cartouche manifest, fact ledgers (`dl` rows with bold right-aligned `dd`), and plate data rows (where the fill and value turn red).
 
-### Plates
-Tipped-in photographs: paper-mat mat with 12px padding (16px bottom), 1px ink-mix border, soft lift shadow. Inside: the photo in a 1px solid-ink frame at a fixed aspect ratio (4/3 grid plates, 3/2 lead, 5/4 hero) with `object-fit: cover` over a paper-deep ground; an uppercase caption row pairing a red bold plate number ("Plate No. 04") with a place note; optionally a display-face h3 + soft-ink body. Caption order is movable (`cap-top` puts it above the image). Dark variant (`plate-dark`) swaps to the buckram-plate mat, paper text, red-light plate numbers, and the heavier shadow.
+### Portage Stamp (`.portage-stamp` / `.meta-stamp`)
+A red-bordered (1.5px), red hand-lettered uppercase tag on paper, rotated -6°, marking each sheet boundary in the gutter ("P · 01" … "Take-out"). JS positions one per section and stamps it in on scroll: opacity 0 at rotate(-14°) scale(1.35) settling to rest in 0.28s. Under 900px the gutter stamps hide and an inline `.meta-stamp` variant (-4°) appears at the head of each sheet's meta row. Winter's stamp swaps red for blue.
 
-### Portage Stamps
-Section-boundary marks in two forms. **Gutter form:** built by JS at each section's top in the route gutter — 0.6rem mono 700 uppercase, red text, 1.5px red border, paper background, rotated −6°; `on-dark` swaps to spruce-deep background with red-light ink for buckram sections. Labeled "P · 01" through "P · 05", closing with "Take-out". **Inline form (`.meta-stamp`):** the same stamp folded into entry-meta rows at ≤900px when the gutter narrows — 0.62rem, 2px 8px padding, −4° rotation, red-light on night pages.
+### Plate (`.plate`)
+A field photograph: plate-white mat (12px padding), hairline ink-mix border, plate-lift shadow; the image itself gets a 1px full-ink border, 4:3 (lead plate 3:2), paper-deep placeholder behind lazy loads. Caption is a hand-lettered ink-soft row with the Fig. number in red, below the image by default, above it on `.cap-top` plates; one plate per grid carries `.tilt-l`. **Winter variant** (`.plate-winter`): image border and Fig. number turn lake blue. Fig. numbering is continuous across the site (the chart is Fig. 01; plates run Fig. 02–09).
 
-### Navigation
-Fixed spruce-deep index bar: the Municipality logo boxed on a paper chip; numbered index links ("01 About") in 0.74rem mono 700 uppercase, paper-soft resting, paper + 2px red underline on hover; red-light entry numbers in tabular figures. At ≤900px it becomes a burger (2px paper-soft border, three 2px bars) opening a full-screen spruce-deep overlay sliding in from the right (0.3s ease-out): links jump to Big Shoulders 2rem over dotted dividers. Body scroll locks while open.
+### Ledger List (`.ledger-list`)
+The hand-kept registers: a 1.5px ink top rule, 25%-ink hairline row separators; each row a baseline flex of bold name, dotted fill, and a hand-lettered red "Open →" (`.ledger-go`). Row hover turns the name red and inverts the go-mark to red-on-paper (0.12s linear). Linkless entries use `.ledger-local` — ink-soft with a dotted 50%-ink border ("In town"). Optional italic `.ledger-note` for caveats.
 
-### Ledger Lists
-Hand-kept registers: borderless list with a 1px top rule and 1px ink-mix dividers (30%/18%). Each row is a baseline flex of bold name, optional italic note, dotted leader, and an uppercase red "Open →" action chip; hovering the row turns the name red and inks the chip solid red. No-link entries swap the chip for a dotted-bordered soft-ink "In town" tag.
+### Widget Well (`.widget-well`)
+The frame around third-party Whereabouts registers: plate-white, neatlined (3px/4px insets), min-height 130px, with a centered uppercase ink-soft label rendered by `::before` — "Loading the live register…" at rest, removed once JS marks the well `.loaded` (widget grew or populated its shadow root), or replaced with "Register unavailable — please check back." on `.failed` after ~28s of polling. Widget internals are third-party and are not styled.
 
-### Widget Wells
-Frames for third-party Whereabouts operator widgets: 1px ink-mix border on paper-mat, 22px padding, 130px min-height. A centered uppercase label reads "Loading the live register…" via `::before` until JS marks the well `loaded` (widget grew past 60px or populated its shadow root, polled every 700ms); after ~28s unresolved wells become `failed` and the label switches to "Register unavailable — please check back." Widget internals are third-party and not styled by this system.
+### Navigation (`.nav`)
+Fixed paper strip, 2px ink bottom rule plus the seam shadow; the municipal logo sits in a paper-bright mat with a 30%-ink hairline. Links are Amatic SC 700, 1.3rem, 0.14em, uppercase, each prefixed by a red tabular numeral ("01 About"); hover turns text and a 2px bottom border red in 0.12s. Under 900px a square ink-bordered burger opens a full-screen paper index (2.4rem entries, dotted separators) sliding in from the right over 0.3s.
 
-### Marginalia
-Organic wear inked onto the paper grounds, rationed to five marks sitewide: a coffee-cup ring (About, upper right), a fish hook and a tracked-dirt cluster (Activities), and a smaller cup ring plus a dried-mud scuff (Places). Each is an inline SVG in warm browns (#7A4A28 coffee, #5B4A38/#6B5643 dirt) at 12–26% opacity, roughened with feTurbulence displacement, positioned absolute behind the content (z-index 0 under the entry-inner at z-index 1), `mix-blend-mode: multiply`, `pointer-events: none`, `aria-hidden`. At ≤900px the two Places marks hide and the rest shrink. Add new marks sparingly — wear is a seasoning, never a pattern fill.
+### The Hero Chart (signature)
+An authored, full-viewport SVG chart of Lake Temagami (`viewBox 0 0 1440 900`, slice-fit), aria-hidden with the real heading in the overlay. Its anatomy is the world's reference drawing:
+- **Defs as bare geometry:** lake and arm outlines are `<path>` defs; each water body is built from layered `<use>` elements — blue fill at 0.16 opacity, then the `waterline` pattern (a 120×14 blue wave line at 0.5 opacity), then a 2–2.2px ink stroke.
+- **Hand filter** on all linework (feTurbulence fractalNoise 0.012 / displacement 7).
+- **Vocabulary:** contour lines on land (1px ink at 0.12–0.16 opacity), pine symbols (1.3px ink strokes at 0.35), islands in paper fill with ink strokes, the red route (2.6px, round caps) with double-tick portages, red direction arrows, a filled red access dot and an open ink town circle.
+- **Labels:** italic Alegreya on water (blue, tracked, rotated with the water), roman for settlements; hand-lettered Amatic notes for the compass "N" and the corner note "Fig. 01 · not to scale — after the old canoe guides."
+- **Furniture:** compass rose (ink circle, quartered needle with paper-filled west/south/east points), the chart key (neatlined legend, hidden under 900px), and the title cartouche lower-left carrying the manifest rows, the homeland acknowledgement, and the blaze button.
+- **The Real Features Rule.** The chart labels only real, verifiable features (Lake Temagami, Bear Island, North-West Arm, the town, access); no decorative invented geography or fictitious place names.
 
-### The Lantern Night Page
-The log's last page: spruce-deep ground with a fixed radial lantern glow (640×500px ellipse at 50%/34%, lamp at 24% → 8% → transparent), centered content column (780px), paper display title, paper-soft text and a footer above a dotted paper rule with the boxed Tredco logo. This composition exists once, at the close.
+### The Route Line (signature)
+One red 2.5px SVG path down the gutter for the full document height, rebuilt by JS on load/resize: it zigzags (amplitude ≤16px) to touch each section boundary. Its stroke-dash is tied to scroll progress via requestAnimationFrame, so the route draws itself as the reader travels; portage stamps ink in as their sheet is reached.
 
-### Motion Grammar
-One authored grammar, all riding `--ease-out: cubic-bezier(0.16, 1, 0.3, 1)`:
-- **Ink-in:** content blocks below the fold start at opacity 0 / 16px down (`.pre`) and settle (`.inked`) over 0.6s when 12% enters the viewport — once, never re-run.
-- **Stamp settle:** portage stamps arrive at −14° / scale 1.35 and press to −6° / scale 1 over 0.28s as the reader scrolls past their section.
-- **Route draw:** the red gutter path (2.5px stroke, zig-zagging toward each section boundary) draws with scroll progress via stroke-dashoffset, rAF-throttled; it rebuilds on resize and after widgets load.
-- **Binary hovers:** color/background flips are 0.12s linear — an ink stamp, not a fade. The mobile index slides 0.3s ease-out.
-- **Reduced motion:** everything pre-inked, stamps resting at −6°, route fully drawn, smooth scroll off, all transition/animation durations forced to 0.01ms.
+### Named Rules (motion)
+**The Surveyed-In Rule.** Content arrives once, on first view: below-fold elements start at opacity 0 / translateY(16px) and ink in over 0.6s with `cubic-bezier(0.16, 1, 0.3, 1)` (IntersectionObserver, unobserved after firing). Nothing re-animates.
 
-### Browser Surfaces
-The parts the browser draws are re-inked to match: selection is red with paper text; `:focus-visible` is a 2px red outline offset 3px; the scrollbar is a 12px spruce thumb (red on hover) inset 2px on a paper-deep track (`scrollbar-width: thin` on Firefox). The favicon is the spruce/red route-triangle mark.
+**The Binary Hover Rule.** Hover states are instant ink decisions — color/background swaps at 0.12s linear. No lifts, scales, glows, or eased flourishes on hover.
+
+**The Reduced-Motion Rule.** Under `prefers-reduced-motion: reduce`, everything is already in place: smooth scroll off, pre-states visible, stamps rested, the route fully drawn (`stroke-dashoffset: 0 !important`), all transitions ~0ms.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** put every quantity in a ruled row — dotted leader, tabular numerals, bold right-set value (The Ruled Quantity Rule).
-- **Do** treat photographs as plates: matted (12px), double-bordered, numbered in red, captioned in uppercase mono, at a fixed aspect ratio.
-- **Do** keep hover and active states binary — full flips to solid red or full inversions, 0.12s linear.
-- **Do** mark new sections with a portage stamp (gutter form ≥900px, inline meta-stamp form below) and keep them on the route line's path list.
-- **Do** box any white-ground logo on a paper chip with a hairline border when it sits on buckram.
-- **Do** draw hairlines with `color-mix` transparencies of ink (on paper) or paper (on buckram) so rules stay material-relative.
+- **Do** frame every new surface with a neatline (1.5px ink border + paper/ink inset box-shadow rules) on paper-bright or plate-white.
+- **Do** set all display lettering in Amatic SC 700 uppercase with tracking, and all reading text in Alegreya; italic Alegreya for anything "on the water."
+- **Do** keep route red for the route and actions only, and lake blue for water and winter only.
+- **Do** draw rules with `color-mix` fades (25–55% ink) — dotted for leaders, hairline for list rows.
+- **Do** give numbered figures continuous Fig. numbers and tabular numerals.
+- **Do** keep the route gutter clear and let JS rebuild the route path whenever the document height changes (e.g., after a widget loads).
+- **Do** honour reduced motion by presenting the finished, fully-drawn state.
 
 ### Don't:
-- **Don't** use `border-radius`, ever — the log has no rounded corners.
-- **Don't** introduce a third typeface, a neutral UI sans, or lowercase display headings.
-- **Don't** pour red as a background larger than a button, and don't use Lantern Gold outside the night page's glow.
-- **Don't** warm the paper — no cream, beige, or pure-white grounds.
-- **Don't** shadow anything except plates; nav, buttons, wells, and stamps print flat.
-- **Don't** add looping or scroll-repeating animation; motion runs once on arrival, and the route draw is the only scroll-bound effect.
-- **Don't** restyle Whereabouts widget internals or move images off the Webflow CDN — both are bound constraints, framed by wells and plates instead.
+- **Don't** use border-radius, gradients, pure white (#FFF), or pure black (#000) — the palette's ten paper/ink tones are the whole material world.
+- **Don't** cast decorative or black shadows; only the three ink-tinted shadows above exist (plates, cartouche, nav seam).
+- **Don't** add invented or decorative geography to the chart — real, verifiable features only.
+- **Don't** style Whereabouts widget internals; the well frame and its loading/failed states are the site's only claim on them.
+- **Don't** alter the homeland acknowledgement — "Traditional Homeland of the Teme Augama Anishinabek" is client-supplied copy, preserved verbatim.
+- **Don't** replace CDN imagery paths — photography and logos live on the client's Webflow CDN (`cdn.prod.website-files.com`).
+- **Don't** ease hovers or animate on scroll beyond the route line and the one-time surveyed-in reveal.

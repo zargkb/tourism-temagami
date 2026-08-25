@@ -1,6 +1,6 @@
 # Tourism Temagami — The Heart of the Forest
 
-Official destination-marketing site for Temagami, Northeastern Ontario, presented as **The Trip Log** — one continuous canoe-trip ledger: dated entries, tipped-in photo plates, ruled route data, and a red route line drawn down the page as you read.
+Official destination-marketing site for Temagami, Northeastern Ontario, presented as **The Route Map** — a hand-inked canoe-country survey in the tradition of the old Temagami paddling guides: an authored chart of Lake Temagami, neatline-framed sheets, field-photograph figures, and a red route drawn down the page as you read.
 
 Built as a dependency-free static site: `index.html` + `styles.css` + `app.js`. No build step.
 
@@ -24,6 +24,6 @@ Any static host works. For GitHub Pages: Settings → Pages → deploy from the 
 
 ## Design system
 
-Visual world: spruce buckram `#1E2B20`, chart paper `#EDF2EE`, canoe-hull red `#B3402A`; Big Shoulders Display (display caps) + Courier Prime (log voice). See `DESIGN.md` and `PRODUCT.md` for the recorded system and product context.
+Visual world: map paper `#F2EFE4`, pine ink `#22403A`, canoe-route red `#9E3B24`, lake blue `#31536B`; Amatic SC (hand-lettered caps) + Alegreya (guidebook serif). See `DESIGN.md` and `PRODUCT.md` for the recorded system and product context.
 
 © Municipality of Temagami · Tredco

@@ -7,17 +7,17 @@
   <meta name="description" content="Experience Temagami: 2,400 km of canoe routes, ancient old-growth pine forests, deep clear lakes. Plan your trip in the Heart of the Forest, Northeastern Ontario.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231E2B20'/%3E%3Cpath d='M6 22 L16 8 L26 22 Z' fill='none' stroke='%23B3402A' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2EFE4'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%2322403A' stroke-width='1.5'/%3E%3Cpath d='M16 6 L19 16 L16 26 L13 16 Z' fill='%239E3B24'/%3E%3C/svg%3E">
 </head>
 <body>
 <!--
-THESIS: Tourism Temagami as one continuous canoe-trip ledger — dated entries, tipped-in photo plates, ruled route data — refusing the category's full-bleed-hero-plus-card-grid arrangement.
-OWN-WORLD: spruce buckram (#1E2B20), chart paper (#EDF2EE), canoe-hull red (#B3402A); Big Shoulders Display caps + Courier Prime log voice; one red route line drawn down the page, portage stamps at section boundaries; binary inked states, ruled quantities beside every claim, one lantern-lit night page at the close.
-STORY: a trip-planner opens the log, believes this wilderness is real and reachable, and clicks through to an operator or Plan Your Trip.
-FIRST VIEWPORT: TEMAGAMI stamped huge over buckram, left-set; Plate No. 01 tipped in right with ruled data (47°03′N 79°47′W · 2,400 km); homeland acknowledgement as a first-class ruled line; BEGIN THE ROUTE lower-left.
-FORM: trip logbook, candidate 7 of 7, seed 88c2e9bd, code-led.
+THESIS: Tourism Temagami as a hand-inked canoe-route survey — sheets, landings, portage marks in the tradition of the old Temagami paddling guides — refusing both the photo-hero-plus-cards default and the generic interactive-map widget.
+OWN-WORLD: map paper (#F2EFE4), pine ink (#22403A), route red (#9E3B24), lake blue (#31536B); Amatic SC hand-lettered caps + Alegreya guidebook serif; neatline-framed sheets; water lining, contour hatching, an authored SVG chart of Lake Temagami; one red route drawn down the page with portage marks; organic wear kept.
+STORY: a trip-planner unfolds the map, believes this wilderness is real and reachable, and clicks through to an operator.
+FIRST VIEWPORT: a full-viewport inked chart of Lake Temagami — water lining, Bear Island, the arms, compass rose, chart key, Fig. 01 not-to-scale note — TEMAGAMI hand-lettered across the chart (set over land, clipping the North-West Arm: a recorded legibility adaptation, keeping the title off the water lining), title cartouche lower-left carrying the manifest, homeland acknowledgement, and BEGIN THE ROUTE.
+FORM: hand-drawn route cartography, user-locked pick, seed 88c2e9bd, code-led.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
 -->
 
@@ -32,7 +32,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <li><a href="#activities"><span class="nav-no">02</span>Activities</a></li>
       <li><a href="#places"><span class="nav-no">03</span>Places</a></li>
     </ul>
-    <button class="nav-burger" aria-expanded="false" aria-controls="nav-index" aria-label="Open index">
+    <button class="nav-burger" aria-expanded="false" aria-controls="nav-index" aria-label="Open legend">
       <span></span><span></span><span></span>
     </button>
   </nav>
@@ -41,34 +41,136 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <svg class="route-svg" preserveAspectRatio="none"><path class="route-path" d=""/></svg>
   </div>
 
-  <!-- ══ ENTRY 01 · THE COVER ══ -->
+  <!-- ══ SHEET 1 · THE CHART ══ -->
   <header class="hero" id="top">
-    <div class="hero-grid">
-      <div class="hero-left">
-        <h1 class="hero-title">Tema<wbr>gami</h1>
-        <p class="hero-entry rule-row"><span class="nowrap">Trip log · Entry 01</span><span class="rule-fill"></span><span class="nowrap">N 47°03′ W 79°47′</span></p>
-        <p class="hero-tag">The Heart of the Forest — a wilderness you cannot finish in one trip.</p>
-        <dl class="hero-manifest">
-          <div class="rule-row"><dt>Canoe routes</dt><span class="rule-fill"></span><dd>2,400 km</dd></div>
-          <div class="rule-row"><dt>Forest</dt><span class="rule-fill"></span><dd>Ancient old-growth pine</dd></div>
-          <div class="rule-row"><dt>Homeland</dt><span class="rule-fill"></span><dd>Traditional Homeland of the Teme&nbsp;Augama&nbsp;Anishinabek</dd></div>
-        </dl>
-        <a class="stamp-btn stamp-btn-solid hero-cta" href="#activities">Begin the route ↓</a>
-      </div>
-      <figure class="plate hero-plate">
-        <div class="plate-img">
-          <img src="https://cdn.prod.website-files.com/69d509454724ced5474c6ed1/6a29eef47835646e22928b1f_General%205.jpg" alt="Canoeists on a still Temagami lake below forested cliffs" width="1200" height="900" fetchpriority="high">
-        </div>
-        <figcaption class="plate-caption">
-          <span class="plate-no">Plate No. 01</span>
-          <span>Open water, Lake Temagami</span>
-        </figcaption>
-      </figure>
+    <svg class="chart" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="hand" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="9" result="n"/>
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="7"/>
+        </filter>
+        <pattern id="waterline" width="120" height="14" patternUnits="userSpaceOnUse">
+          <path d="M0 7 q 15 -5 30 0 t 30 0 t 30 0 t 30 0" fill="none" stroke="#31536B" stroke-width="1" opacity="0.5"/>
+        </pattern>
+        <pattern id="icehatch" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="26" stroke="#31536B" stroke-width="1" opacity="0.18"/>
+        </pattern>
+        <path id="lake-shape" d="M 880 -40
+          C 850 60, 900 130, 850 210
+          C 800 290, 700 300, 660 380
+          C 620 460, 660 540, 610 620
+          C 560 700, 430 710, 380 800
+          C 350 855, 360 880, 340 940
+          L 560 940
+          C 590 870, 640 840, 700 800
+          C 780 748, 900 760, 960 690
+          C 1020 620, 990 540, 1040 470
+          C 1090 400, 1180 400, 1230 340
+          C 1290 268, 1260 180, 1310 110
+          C 1345 60, 1380 30, 1400 -40 Z"/>
+        <path id="nwarm-shape" d="M 660 380 C 560 340, 470 350, 360 300 C 280 264, 240 210, 150 190 C 200 240, 230 260, 300 330 C 380 410, 520 420, 610 430"/>
+      </defs>
+
+      <g filter="url(#hand)">
+        <!-- the lake: open water with the arms -->
+        <use href="#lake-shape" fill="#31536B" fill-opacity="0.16"/>
+        <use href="#lake-shape" fill="url(#waterline)"/>
+        <use href="#lake-shape" fill="none" stroke="#22403A" stroke-width="2.2"/>
+
+        <!-- north-west arm -->
+        <use href="#nwarm-shape" fill="#31536B" fill-opacity="0.16"/>
+        <use href="#nwarm-shape" fill="url(#waterline)"/>
+        <use href="#nwarm-shape" fill="none" stroke="#22403A" stroke-width="2"/>
+
+        <!-- bear island -->
+        <path id="bear" d="M 830 470 C 800 440, 810 400, 850 390 C 900 378, 940 400, 935 445 C 930 490, 870 505, 830 470 Z"
+          fill="#F2EFE4" stroke="#22403A" stroke-width="2"/>
+        <!-- small islands -->
+        <path d="M 730 590 c -14 -18, 8 -36, 26 -26 c 20 11, 6 40, -26 26 Z" fill="#F2EFE4" stroke="#22403A" stroke-width="1.6"/>
+        <path d="M 1050 300 c -12 -16, 10 -30, 24 -20 c 15 11, 2 34, -24 20 Z" fill="#F2EFE4" stroke="#22403A" stroke-width="1.6"/>
+        <path d="M 900 610 c -10 -14, 8 -26, 20 -17 c 13 9, 2 28, -20 17 Z" fill="#F2EFE4" stroke="#22403A" stroke-width="1.4"/>
+
+        <!-- contours on land -->
+        <path d="M 120 520 C 220 480, 300 520, 380 560 C 440 590, 470 640, 520 700" fill="none" stroke="#22403A" stroke-width="1" opacity="0.16"/>
+        <path d="M 80 610 C 190 570, 290 610, 360 660 C 410 695, 430 730, 470 790" fill="none" stroke="#22403A" stroke-width="1" opacity="0.13"/>
+        <path d="M 1180 620 C 1250 580, 1330 590, 1400 630" fill="none" stroke="#22403A" stroke-width="1" opacity="0.15"/>
+        <path d="M 1140 720 C 1230 680, 1340 690, 1420 740" fill="none" stroke="#22403A" stroke-width="1" opacity="0.12"/>
+
+        <!-- pine symbols -->
+        <g stroke="#22403A" stroke-width="1.3" opacity="0.35" fill="none">
+          <path d="M 250 470 l 7 -14 l 7 14 M 257 456 v 22"/>
+          <path d="M 180 560 l 7 -14 l 7 14 M 187 546 v 22"/>
+          <path d="M 1250 500 l 7 -14 l 7 14 M 1257 486 v 22"/>
+          <path d="M 1320 560 l 7 -14 l 7 14 M 1327 546 v 22"/>
+          <path d="M 460 830 l 7 -14 l 7 14 M 467 816 v 22"/>
+        </g>
+
+        <!-- the route: solid red, Wilson-style, with portage double-ticks -->
+        <path d="M 420 850 C 480 780, 560 760, 640 700 C 720 640, 700 560, 760 500 C 820 440, 900 460, 960 400 C 1020 340, 1060 280, 1130 220 C 1180 176, 1230 150, 1290 120"
+          fill="none" stroke="#9E3B24" stroke-width="2.6" stroke-linecap="round"/>
+        <g stroke="#9E3B24" stroke-width="2" opacity="0.9">
+          <path d="M 655 688 l 10 12 M 668 678 l 10 12"/>
+          <path d="M 1122 232 l 10 12 M 1135 222 l 10 12"/>
+        </g>
+        <g fill="#9E3B24">
+          <path d="M 760 500 l -14 4 l 10 10 Z"/>
+          <path d="M 1130 220 l -14 4 l 10 10 Z"/>
+        </g>
+        <!-- access + town marks -->
+        <circle cx="420" cy="850" r="5" fill="#9E3B24"/>
+        <circle cx="1290" cy="120" r="5.5" fill="none" stroke="#22403A" stroke-width="2"/>
+      </g>
+
+      <!-- water labels: italic serif, cartographic convention -->
+      <text x="700" y="655" font-family="Alegreya, serif" font-style="italic" font-size="26" letter-spacing="7" fill="#31536B" opacity="0.85" transform="rotate(-14 700 655)">LAKE TEMAGAMI</text>
+      <text x="838" y="452" font-family="Alegreya, serif" font-style="italic" font-size="15" fill="#22403A" opacity="0.8">Bear Island</text>
+      <text x="240" y="255" font-family="Alegreya, serif" font-style="italic" font-size="15" letter-spacing="2" fill="#31536B" opacity="0.75" transform="rotate(18 240 255)">North-West Arm</text>
+      <text x="405" y="885" font-family="Alegreya, serif" font-size="14" letter-spacing="1" fill="#22403A" opacity="0.8">access</text>
+      <text x="1305" y="112" font-family="Alegreya, serif" font-size="15" letter-spacing="1.5" fill="#22403A" opacity="0.9">Temagami</text>
+
+      <!-- compass rose -->
+      <g transform="translate(1300 250)" stroke="#22403A" fill="#22403A" opacity="0.85">
+        <circle r="34" fill="none" stroke-width="1.4"/>
+        <circle r="2.6" stroke="none"/>
+        <path d="M 0 -30 L 5 -5 L 0 -2 L -5 -5 Z" stroke="none"/>
+        <path d="M 0 30 L 5 5 L 0 2 L -5 5 Z" fill="#F2EFE4" stroke-width="1.1"/>
+        <path d="M -30 0 L -5 -5 L -2 0 L -5 5 Z" fill="#F2EFE4" stroke-width="1.1"/>
+        <path d="M 30 0 L 5 -5 L 2 0 L 5 5 Z" fill="#F2EFE4" stroke-width="1.1"/>
+        <text y="-42" text-anchor="middle" font-family="'Amatic SC', cursive" font-size="26" font-weight="700" stroke="none">N</text>
+      </g>
+
+      <!-- hand note -->
+      <text x="1420" y="874" text-anchor="end" font-family="'Amatic SC', cursive" font-size="24" fill="#22403A" opacity="0.75" transform="rotate(-2 1420 874)">Fig. 01 · not to scale — after the old canoe guides</text>
+    </svg>
+
+    <div class="hero-overlay">
+      <h1 class="hero-title">Tema<wbr>gami</h1>
+      <p class="hero-tag">The Heart of the Forest — a wilderness you cannot finish in one trip.</p>
+    </div>
+
+    <div class="chart-key" aria-label="Key to the chart">
+      <p class="chart-key-title">Key</p>
+      <ul>
+        <li><svg viewBox="0 0 44 12" aria-hidden="true"><path d="M2 8 C 12 2, 24 10, 42 4" fill="none" stroke="#9E3B24" stroke-width="2.4" stroke-linecap="round"/></svg>canoe route</li>
+        <li><svg viewBox="0 0 44 12" aria-hidden="true"><path d="M14 10 l 7 -8 M 23 10 l 7 -8" stroke="#9E3B24" stroke-width="2"/></svg>portage</li>
+        <li><svg viewBox="0 0 44 12" aria-hidden="true"><circle cx="22" cy="6" r="4" fill="#9E3B24"/></svg>access / put-in</li>
+        <li><svg viewBox="0 0 44 12" aria-hidden="true"><circle cx="22" cy="6" r="4.5" fill="none" stroke="#22403A" stroke-width="2"/></svg>town</li>
+      </ul>
+    </div>
+    <div class="cartouche">
+      <p class="cartouche-kicker">Tourism Temagami · a canoe-country survey</p>
+      <dl class="cartouche-manifest">
+        <div class="rule-row"><dt>Canoe routes</dt><span class="rule-fill"></span><dd>2,400 km</dd></div>
+        <div class="rule-row"><dt>Forest</dt><span class="rule-fill"></span><dd>Ancient old-growth pine</dd></div>
+        <div class="rule-row"><dt>Homeland</dt><span class="rule-fill"></span><dd>Traditional Homeland of the Teme&nbsp;Augama&nbsp;Anishinabek</dd></div>
+        <div class="rule-row"><dt>Surveyed</dt><span class="rule-fill"></span><dd>N 47°03′ W 79°47′ · 2026</dd></div>
+      </dl>
+      <a class="blaze-btn" href="#activities">Begin the route ↓</a>
     </div>
   </header>
 
-  <!-- ══ ENTRY 02 · ABOUT ══ -->
-  <section class="entry paper" id="about">
+  <!-- ══ SHEET 2 · ABOUT ══ -->
+  <section class="entry" id="about">
     <!-- marginalia: coffee ring, upper right -->
     <svg class="mark mark-coffee" aria-hidden="true" viewBox="0 0 170 170">
       <defs>
@@ -90,7 +192,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     </svg>
     <div class="entry-inner">
       <h2 class="entry-title">Where wilderness meets wonder</h2>
-      <p class="entry-meta rule-row"><span class="meta-stamp">P · 01</span><span>Entry 02 · The region</span><span class="rule-fill"></span><span>Logged year-round · 2026</span></p>
+      <p class="entry-meta rule-row"><span class="meta-stamp">P · 01</span><span>Sheet 2 · The region</span><span class="rule-fill"></span><span>Logged year-round · 2026</span></p>
       <div class="entry-body">
         <p>Nestled in Northeastern Ontario, Temagami is a pristine wilderness region renowned for its crystal-clear deep-water lakes, towering old-growth pine forests, and over 2,400 kilometres of legendary canoe routes. Whether you're paddling the ancient waterways of Temagami, hiking to the top of the iconic Fire Tower for panoramic views, or casting a line at dawn — this is where adventure lives.</p>
         <p>From the thrill of backcountry exploration in summer to the serenity of snow-covered forests in winter, Temagami offers year-round experiences for every kind of traveller. This is a refuge for adventurers and dreamers.</p>
@@ -103,8 +205,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     </div>
   </section>
 
-  <!-- ══ ENTRY 03 · ACTIVITIES · OPEN-WATER PAGES ══ -->
-  <section class="entry paper entry-activities" id="activities">
+  <!-- ══ SHEET 3 · ACTIVITIES · OPEN-WATER ══ -->
+  <section class="entry entry-activities" id="activities">
     <!-- marginalia: a fish hook left on the page -->
     <svg class="mark mark-hook" aria-hidden="true" viewBox="0 0 130 190">
       <g fill="none" stroke="#33413A" stroke-width="4" stroke-linecap="round" opacity="0.5">
@@ -135,7 +237,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     </svg>
     <div class="entry-inner wide">
       <h2 class="entry-title">Your adventure awaits</h2>
-      <p class="entry-meta rule-row"><span class="meta-stamp">P · 02</span><span>Entry 03 · Things to do</span><span class="rule-fill"></span><span>Open-water season · logged May–Oct</span></p>
+      <p class="entry-meta rule-row"><span class="meta-stamp">P · 02</span><span>Sheet 3 · Things to do</span><span class="rule-fill"></span><span>Open-water season · logged May–Oct</span></p>
 
       <div class="plate-lead">
         <figure class="plate">
@@ -143,7 +245,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <img src="https://cdn.prod.website-files.com/69d509454724ced5474c6ed1/6a29eef4dda19395c99a60ea_canoeing%201.png" alt="Canoeing through Temagami waterways" loading="lazy" width="1200" height="800">
           </div>
           <figcaption class="plate-caption">
-            <span class="plate-no">Plate No. 02</span>
+            <span class="plate-no">Fig. 02</span>
             <span>The waterways</span>
           </figcaption>
         </figure>
@@ -163,7 +265,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <h3>Hiking &amp; Trails</h3>
             <p>Trek through old-growth forests and climb the iconic Temagami Fire Tower.</p>
           </div>
-          <figcaption class="plate-caption"><span class="plate-no">Plate No. 03</span><span>The high ground</span></figcaption>
+          <figcaption class="plate-caption"><span class="plate-no">Fig. 03</span><span>The high ground</span></figcaption>
         </figure>
         <figure class="plate">
           <div class="plate-img">
@@ -173,7 +275,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <h3>Fishing &amp; Hunting</h3>
             <p>Cast for walleye, bass, and pike in some of Ontario's richest waters.</p>
           </div>
-          <figcaption class="plate-caption"><span class="plate-no">Plate No. 04</span><span>The catch</span></figcaption>
+          <figcaption class="plate-caption"><span class="plate-no">Fig. 04</span><span>The catch</span></figcaption>
         </figure>
         <figure class="plate tilt-l">
           <div class="plate-img">
@@ -183,7 +285,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <h3>Backcountry Camping</h3>
             <p>Set up camp on pristine shorelines and fall asleep to the sound of loons.</p>
           </div>
-          <figcaption class="plate-caption"><span class="plate-no">Plate No. 05</span><span>The night</span></figcaption>
+          <figcaption class="plate-caption"><span class="plate-no">Fig. 05</span><span>The night</span></figcaption>
         </figure>
         <figure class="plate cap-top">
           <div class="plate-img">
@@ -193,29 +295,29 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <h3>Bushplane Adventures</h3>
             <p>Fly into remote lakes and experience Temagami from a whole new perspective.</p>
           </div>
-          <figcaption class="plate-caption"><span class="plate-no">Plate No. 06</span><span>The fly-in</span></figcaption>
+          <figcaption class="plate-caption"><span class="plate-no">Fig. 06</span><span>The fly-in</span></figcaption>
         </figure>
         <figure class="plate">
           <div class="plate-img">
-            <img src="https://cdn.prod.website-files.com/69d509454724ced5474c6ed1/6a29eef43160485c363423db_Nature%201.jpg" alt="Canoes at the base of Temagami cliffs" loading="lazy" width="800" height="600">
+            <img src="https://cdn.prod.website-files.com/69d509454724ced5474c6ed1/6a29eef43160485c363423db_Nature%201.jpg" alt="Misty forest reflected in a still Temagami lake at dawn" loading="lazy" width="800" height="600">
           </div>
           <div class="plate-body">
             <h3>Nature &amp; Wildlife</h3>
             <p>Birdwatch, photograph, and explore one of Ontario's most biodiverse regions.</p>
           </div>
-          <figcaption class="plate-caption"><span class="plate-no">Plate No. 07</span><span>The lookers-on</span></figcaption>
+          <figcaption class="plate-caption"><span class="plate-no">Fig. 07</span><span>The lookers-on</span></figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <!-- ══ ENTRY 04 · HARD-WATER PAGES ══ -->
-  <section class="entry buckram entry-winter" id="winter">
+  <!-- ══ SHEET 4 · HARD-WATER ══ -->
+  <section class="entry entry-winter" id="winter">
     <div class="entry-inner wide">
       <h2 class="entry-title">Freeze-up</h2>
-      <p class="entry-meta rule-row"><span class="meta-stamp">P · 03</span><span>Entry 04 · Hard-water season</span><span class="rule-fill"></span><span>Logged Dec–Mar</span></p>
+      <p class="entry-meta rule-row"><span class="meta-stamp">P · 03</span><span>Sheet 4 · Hard-water season</span><span class="rule-fill"></span><span>Logged Dec–Mar</span></p>
       <div class="plate-grid two">
-        <figure class="plate plate-dark">
+        <figure class="plate plate-winter">
           <div class="plate-img">
             <img src="https://cdn.prod.website-files.com/69d509454724ced5474c6ed1/6a29eef47835646e22928b15_Snowmobiling%209.jpg" alt="Snowmobiling groomed Temagami forest trails" loading="lazy" width="800" height="600">
           </div>
@@ -223,9 +325,9 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <h3>Snowmobiling</h3>
             <p>Explore frozen lakes and forest trails on hundreds of kilometres of groomed snowmobile routes.</p>
           </div>
-          <figcaption class="plate-caption"><span class="plate-no">Plate No. 08</span><span>The trail network</span></figcaption>
+          <figcaption class="plate-caption"><span class="plate-no">Fig. 08</span><span>The trail network</span></figcaption>
         </figure>
-        <figure class="plate plate-dark">
+        <figure class="plate plate-winter">
           <div class="plate-img">
             <img src="https://cdn.prod.website-files.com/69d509454724ced5474c6ed1/6a29eef4ea53e9822b6941d3_Ice%20Fishing%204.jpg" alt="Ice fishing on a frozen Temagami lake" loading="lazy" width="800" height="600">
           </div>
@@ -233,14 +335,14 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <h3>Ice Fishing</h3>
             <p>Drop a line through the ice for lake trout, walleye, and whitefish on frozen Temagami lakes.</p>
           </div>
-          <figcaption class="plate-caption"><span class="plate-no">Plate No. 09</span><span>Through the ice</span></figcaption>
+          <figcaption class="plate-caption"><span class="plate-no">Fig. 09</span><span>Through the ice</span></figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <!-- ══ ENTRY 05 · PLACES ══ -->
-  <section class="entry paper" id="places">
+  <!-- ══ SHEET 5 · PLACES ══ -->
+  <section class="entry" id="places">
     <!-- marginalia: a second, smaller cup ring -->
     <svg class="mark mark-coffee-sm" aria-hidden="true" viewBox="0 0 120 120">
       <defs>
@@ -274,7 +376,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     </svg>
     <div class="entry-inner wide">
       <h2 class="entry-title">Places to go</h2>
-      <p class="entry-meta rule-row"><span class="meta-stamp">P · 04</span><span>Entry 05 · The register</span><span class="rule-fill"></span><span>Operators &amp; landings · kept current 2026</span></p>
+      <p class="entry-meta rule-row"><span class="meta-stamp">P · 04</span><span>Sheet 5 · The landings</span><span class="rule-fill"></span><span>Operators &amp; landings · kept current 2026</span></p>
 
       <div class="register" id="reg-accommodations">
         <h3 class="register-title">Accommodations</h3>
@@ -360,13 +462,24 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     </div>
   </section>
 
-  <!-- ══ LAST PAGE · THE LANTERN ══ -->
-  <section class="entry night" id="plan">
-    <div class="lantern" aria-hidden="true"></div>
-    <div class="entry-inner night-inner">
-      <p class="night-meta rule-row"><span class="meta-stamp">Take-out</span><span>Last page</span><span class="rule-fill"></span><span>The wilderness is calling</span></p>
-      <h2 class="night-title">Ready to discover the Heart&nbsp;of&nbsp;the&nbsp;Forest?</h2>
-      <p class="night-text">Start planning your Temagami adventure today. Whether you're here for a weekend or a lifetime, there is more of this place than one trip can hold.</p>
+  <!-- ══ LAST SHEET · TAKE-OUT ══ -->
+  <section class="entry entry-close" id="plan">
+    <div class="entry-inner close-inner">
+      <p class="close-meta rule-row"><span class="meta-stamp">Take-out</span><span>Last sheet</span><span class="rule-fill"></span><span>The wilderness is calling</span></p>
+      <div class="close-cartouche">
+        <svg class="close-rose" aria-hidden="true" viewBox="0 0 80 80">
+          <g stroke="#22403A" fill="#22403A" opacity="0.85" transform="translate(40 40)">
+            <circle r="26" fill="none" stroke-width="1.2"/>
+            <circle r="2.4" stroke="none"/>
+            <path d="M 0 -23 L 4.5 0 L 0 6 L -4.5 0 Z" stroke="none"/>
+            <path d="M 0 23 L 4 3 L -4 3 Z" fill="#F2EFE4" stroke-width="1"/>
+            <line x1="-23" y1="0" x2="-8" y2="0" stroke-width="1"/>
+            <line x1="8" y1="0" x2="23" y2="0" stroke-width="1"/>
+          </g>
+        </svg>
+        <h2 class="close-title">Ready to discover the Heart&nbsp;of&nbsp;the&nbsp;Forest?</h2>
+        <p class="close-text">Start planning your Temagami adventure today. Whether you're here for a weekend or a lifetime, there is more of this place than one trip can hold.</p>
+      </div>
       <footer class="footer">
         <img class="footer-logo" src="https://cdn.prod.website-files.com/69d509454724ced5474c6ed1/6a2acbb7a5fba71af9b2440c_tredco-logo-transparent.png" alt="Tredco — Temagami Regional Economic Development Corporation" width="140" height="50" loading="lazy">
         <p class="footer-line">&copy; 2026 Municipality of Temagami &middot; The Heart of the Forest &middot; Northeastern Ontario, Canada</p>

@@ -7,14 +7,14 @@ related_targets: []
 
 # Surface: index.html (Tourism Temagami single-page site)
 
-Mode: Persuade. Visitor: a traveller deciding whether Temagami is their wilderness trip; success is an operator click-through or a Plan Your Trip action.
+Mode: Persuade. Visitor: a traveller deciding whether Temagami is their wilderness trip; success is an operator click-through.
 
-Direction (locked via seed 88c2e9bd, assigned index 7, code-led): **The Trip Log** — the site as a century-old Temagami canoe-trip ledger. Dated entries, full-bleed tipped-in photo plates with catalogue captions, typewriter-mono route data, condensed display caps, spruce buckram + chart paper + canoe-hull red. One red route line drawn down the page with scroll, collecting portage stamps at section boundaries (signature interaction).
+Direction (user-locked on the decision page, seed 88c2e9bd, IMPECCABLE'S PICK, code-led): **The Route Map** — the whole site as a hand-inked canoe-route map in the tradition of Hap Wilson's Temagami portage guides. Ink linework, water lining, contour hatching, hand-lettered labels; sections as sheets of the survey; businesses as landings in the legend. Replaces the previously built Trip Log world (user chose the alternate after seeing it built).
 
-Raises carried from the beaten hand: lantern-lit closing CTA (one warm source in the material); hard ruled quantities beside every claim; binary inked interaction states (no opacity fades); persistent route-line scene; exactly two typefaces (Big Shoulders display caps + Courier Prime log voice).
+World: map paper #F2EFE4, pine ink #22403A, canoe-route red #9E3B24, lake blue #31536B. Amatic SC (hand-lettered caps) + Alegreya (guidebook serif). Neatline double-rule borders frame every sheet. The red route line still travels the whole page (solid, Wilson-style) with portage marks; motion grammar unchanged (surveyed-in reveals, stamp settle, scroll-drawn route).
 
-Content locked in substance (user): all facts, listings, Whereabouts widget IDs, logos, land acknowledgement preserved; minor copy polish only. CTA buttons keep `#` targets (no confirmed URLs — do not invent). Events section remains a clearly-marked Whereabouts embed placeholder.
+First viewport: a full-viewport inked map of Lake Temagami (authored SVG: shoreline, water lining, Bear Island, arms, islands, compass rose, "not to scale" note) with TEMAGAMI hand-lettered across open water and a title cartouche carrying the manifest data, homeland acknowledgement, and the trailhead CTA.
 
-Structure: nav index tabs → ledger cover/Entry 01 hero (photo as Plate No. 01, ruled data lines, homeland acknowledgement first-class) → About entry on chart paper → Activities as season-grouped plates (Open-Water / Hard-Water) → Places as ledger categories (6 Whereabouts widgets + 2 hand-kept ledgers) → Events placeholder → lantern night page CTA/footer.
+Content locked in substance: all listings, Whereabouts widget IDs, logos, land acknowledgement, five organic wear marks (coffee rings, hook, dirt) preserved. No events section, no Plan Your Trip / Contact Us buttons (removed at user request). Map labels restricted to real features (Lake Temagami, Bear Island, the arms, the town); scale bar replaced by an honest "not to scale" note.
 
-Unresolved: Plan Your Trip / Contact Us destinations; Whereabouts events embed code; final say on land-acknowledgement spelling (client copy "Teme Augama Anishinabek" preserved verbatim).
+Unresolved: none beyond the standing CTA-URL absence (hero CTA targets #activities).
